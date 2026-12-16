@@ -10,26 +10,6 @@ profile:
   store-selected: true
 proxies:
   -
-    name: "hysteria 🇺🇸_US_美国_IPV4 (3)"
-    type: hysteria
-    server: "38.6.222.132"
-    port: 11008
-    auth-str: dongtaiwang.com
-    alpn:
-      - h3
-    skip-cert-verify: true
-    up: "11 Mbps"
-    down: "55 Mbps"
-    sni: bing.com
-  -
-    name: "ss 新西兰+V2CROSS.COM (4)"
-    type: ss
-    server: "202.50.253.81"
-    port: 19999
-    cipher: aes-256-gcm
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  -
     name: "ss 🇮🇹IT-202.50.253.54-0196"
     type: ss
     server: "202.50.253.54"
@@ -38,9 +18,9 @@ proxies:
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
   -
-    name: "ss 🇮🇹IT-202.50.253.36-0177"
+    name: "ss 意大利 @ripaojiedian"
     type: ss
-    server: "202.50.253.36"
+    server: "202.50.253.63"
     port: 19999
     cipher: aes-256-gcm
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
@@ -62,14 +42,6 @@ proxies:
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
   -
-    name: "ss 🇮🇹IT-202.50.253.63-0195"
-    type: ss
-    server: "202.50.253.63"
-    port: 19999
-    cipher: aes-256-gcm
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  -
     name: "ss 意大利2 @ripaojiedian"
     type: ss
     server: "202.50.253.18"
@@ -78,41 +50,17 @@ proxies:
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
   -
-    name: "ss 新西兰+V2CROSS.COM"
+    name: "ss 🇮🇹IT-202.50.253.63-0195"
+    type: ss
+    server: "202.50.253.63"
+    port: 19999
+    cipher: aes-256-gcm
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  -
+    name: "ss 🇮🇹IT-202.50.253.36-0177"
     type: ss
     server: "202.50.253.36"
-    port: 19999
-    cipher: aes-256-gcm
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  -
-    name: "ss 🇮🇹 意大利 ITA (8)"
-    type: ss
-    server: "202.50.253.72"
-    port: 19999
-    cipher: aes-256-gcm
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  -
-    name: "ss 🇮🇹IT-202.50.253.99-0186"
-    type: ss
-    server: "202.50.253.99"
-    port: 19999
-    cipher: aes-256-gcm
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  -
-    name: "ss 🇮🇹IT-202.50.253.72-0198"
-    type: ss
-    server: "202.50.253.72"
-    port: 19999
-    cipher: aes-256-gcm
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  -
-    name: "ss 🇮🇹 意大利 ITA (6)"
-    type: ss
-    server: "202.50.253.45"
     port: 19999
     cipher: aes-256-gcm
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
@@ -134,9 +82,57 @@ proxies:
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
   -
+    name: "ss 新西兰+V2CROSS.COM"
+    type: ss
+    server: "202.50.253.36"
+    port: 19999
+    cipher: aes-256-gcm
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  -
+    name: "ss 🇮🇹IT-202.50.253.72-0198"
+    type: ss
+    server: "202.50.253.72"
+    port: 19999
+    cipher: aes-256-gcm
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  -
+    name: "ss 🇮🇹IT-202.50.253.18-0183"
+    type: ss
+    server: "202.50.253.18"
+    port: 19999
+    cipher: aes-256-gcm
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  -
     name: "ss 新西兰+V2CROSS.COM (5)"
     type: ss
     server: "202.50.253.54"
+    port: 19999
+    cipher: aes-256-gcm
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  -
+    name: "ss 🇮🇹 意大利 ITA (7)"
+    type: ss
+    server: "202.50.253.81"
+    port: 19999
+    cipher: aes-256-gcm
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  -
+    name: "ss 新西兰+V2CROSS.COM (4)"
+    type: ss
+    server: "202.50.253.81"
+    port: 19999
+    cipher: aes-256-gcm
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  -
+    name: "ss 🇮🇹 意大利 ITA (8)"
+    type: ss
+    server: "202.50.253.72"
     port: 19999
     cipher: aes-256-gcm
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
@@ -147,22 +143,22 @@ proxy-groups:
     type: select
     proxies:
       - AUTO
-      - "hysteria 🇺🇸_US_美国_IPV4 (3)"
-      - "ss 新西兰+V2CROSS.COM (4)"
       - "ss 🇮🇹IT-202.50.253.54-0196"
-      - "ss 🇮🇹IT-202.50.253.36-0177"
+      - "ss 意大利 @ripaojiedian"
       - "ss 🇮🇹 意大利 ITA (2)"
       - "ss 🇮🇹 意大利 ITA (3)"
-      - "ss 🇮🇹IT-202.50.253.63-0195"
       - "ss 意大利2 @ripaojiedian"
-      - "ss 新西兰+V2CROSS.COM"
-      - "ss 🇮🇹 意大利 ITA (8)"
-      - "ss 🇮🇹IT-202.50.253.99-0186"
-      - "ss 🇮🇹IT-202.50.253.72-0198"
-      - "ss 🇮🇹 意大利 ITA (6)"
+      - "ss 🇮🇹IT-202.50.253.63-0195"
+      - "ss 🇮🇹IT-202.50.253.36-0177"
       - "ss 🇮🇹IT-202.50.253.45-0213"
       - "ss 🇮🇹IT-202.50.253.81-0202"
+      - "ss 新西兰+V2CROSS.COM"
+      - "ss 🇮🇹IT-202.50.253.72-0198"
+      - "ss 🇮🇹IT-202.50.253.18-0183"
       - "ss 新西兰+V2CROSS.COM (5)"
+      - "ss 🇮🇹 意大利 ITA (7)"
+      - "ss 新西兰+V2CROSS.COM (4)"
+      - "ss 🇮🇹 意大利 ITA (8)"
   -
     name: AUTO
     type: url-test
@@ -171,22 +167,22 @@ proxy-groups:
     tolerance: 150
     lazy: false
     proxies:
-      - "hysteria 🇺🇸_US_美国_IPV4 (3)"
-      - "ss 新西兰+V2CROSS.COM (4)"
       - "ss 🇮🇹IT-202.50.253.54-0196"
-      - "ss 🇮🇹IT-202.50.253.36-0177"
+      - "ss 意大利 @ripaojiedian"
       - "ss 🇮🇹 意大利 ITA (2)"
       - "ss 🇮🇹 意大利 ITA (3)"
-      - "ss 🇮🇹IT-202.50.253.63-0195"
       - "ss 意大利2 @ripaojiedian"
-      - "ss 新西兰+V2CROSS.COM"
-      - "ss 🇮🇹 意大利 ITA (8)"
-      - "ss 🇮🇹IT-202.50.253.99-0186"
-      - "ss 🇮🇹IT-202.50.253.72-0198"
-      - "ss 🇮🇹 意大利 ITA (6)"
+      - "ss 🇮🇹IT-202.50.253.63-0195"
+      - "ss 🇮🇹IT-202.50.253.36-0177"
       - "ss 🇮🇹IT-202.50.253.45-0213"
       - "ss 🇮🇹IT-202.50.253.81-0202"
+      - "ss 新西兰+V2CROSS.COM"
+      - "ss 🇮🇹IT-202.50.253.72-0198"
+      - "ss 🇮🇹IT-202.50.253.18-0183"
       - "ss 新西兰+V2CROSS.COM (5)"
+      - "ss 🇮🇹 意大利 ITA (7)"
+      - "ss 新西兰+V2CROSS.COM (4)"
+      - "ss 🇮🇹 意大利 ITA (8)"
 rules:
   - "IP-CIDR,127.0.0.0/8,DIRECT,no-resolve"
   - "IP-CIDR,10.0.0.0/8,DIRECT,no-resolve"
