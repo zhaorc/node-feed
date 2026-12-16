@@ -1,4 +1,4 @@
-# Proxy Keeper 精选节点池 2026-12-16T05:34:17.023Z | 16 个节点
+# Proxy Keeper 精选节点池（PC 自动维护，手机订阅自动更新）
 # 国内流量也走代理（配置不依赖 geo 数据，任何客户端都能直接加载）
 mixed-port: 7890
 allow-lan: false
