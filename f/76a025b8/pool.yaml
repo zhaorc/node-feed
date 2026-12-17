@@ -30,9 +30,9 @@ proxies:
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
   -
-    name: "ss 🇮🇹IT-202.50.253.99-0186"
+    name: "ss 🇮🇹IT-202.50.253.18-0183"
     type: ss
-    server: "202.50.253.99"
+    server: "202.50.253.18"
     port: 19999
     cipher: aes-256-gcm
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
@@ -46,9 +46,9 @@ proxies:
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
   -
-    name: "ss 新西兰+V2CROSS.COM (5)"
+    name: "ss 新西兰+V2CROSS.COM (4)"
     type: ss
-    server: "202.50.253.54"
+    server: "202.50.253.81"
     port: 19999
     cipher: aes-256-gcm
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
@@ -78,15 +78,15 @@ proxies:
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
   -
-    name: "ss 新西兰+V2CROSS.COM (4)"
+    name: "ss 🇮🇹IT-202.50.253.99-0186"
     type: ss
-    server: "202.50.253.81"
+    server: "202.50.253.99"
     port: 19999
     cipher: aes-256-gcm
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
   -
-    name: "ss 🇮🇹IT-202.50.253.54-0196"
+    name: "ss 新西兰+V2CROSS.COM (5)"
     type: ss
     server: "202.50.253.54"
     port: 19999
@@ -109,14 +109,14 @@ proxy-groups:
       - AUTO
       - "hysteria 🇫🇷_FR_法国_IPV4"
       - "ss 新西兰+V2CROSS.COM"
-      - "ss 🇮🇹IT-202.50.253.99-0186"
+      - "ss 🇮🇹IT-202.50.253.18-0183"
       - "ss 🇮🇹 意大利 ITA (2)"
-      - "ss 新西兰+V2CROSS.COM (5)"
+      - "ss 新西兰+V2CROSS.COM (4)"
       - "ss 新西兰+V2CROSS.COM (2)"
       - "ss 🇮🇹IT-202.50.253.72-0198"
       - "ss 🇮🇹IT-202.50.253.119-0215"
-      - "ss 新西兰+V2CROSS.COM (4)"
-      - "ss 🇮🇹IT-202.50.253.54-0196"
+      - "ss 🇮🇹IT-202.50.253.99-0186"
+      - "ss 新西兰+V2CROSS.COM (5)"
       - "ss 🇮🇹 意大利 ITA (3)"
   -
     name: AUTO
@@ -128,14 +128,14 @@ proxy-groups:
     proxies:
       - "hysteria 🇫🇷_FR_法国_IPV4"
       - "ss 新西兰+V2CROSS.COM"
-      - "ss 🇮🇹IT-202.50.253.99-0186"
+      - "ss 🇮🇹IT-202.50.253.18-0183"
       - "ss 🇮🇹 意大利 ITA (2)"
-      - "ss 新西兰+V2CROSS.COM (5)"
+      - "ss 新西兰+V2CROSS.COM (4)"
       - "ss 新西兰+V2CROSS.COM (2)"
       - "ss 🇮🇹IT-202.50.253.72-0198"
       - "ss 🇮🇹IT-202.50.253.119-0215"
-      - "ss 新西兰+V2CROSS.COM (4)"
-      - "ss 🇮🇹IT-202.50.253.54-0196"
+      - "ss 🇮🇹IT-202.50.253.99-0186"
+      - "ss 新西兰+V2CROSS.COM (5)"
       - "ss 🇮🇹 意大利 ITA (3)"
 rules:
   - "IP-CIDR,127.0.0.0/8,DIRECT,no-resolve"
