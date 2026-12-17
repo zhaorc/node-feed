@@ -26,22 +26,6 @@ proxies:
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
   -
-    name: "ss 🇮🇹IT-202.50.253.18-0183"
-    type: ss
-    server: "202.50.253.18"
-    port: 19999
-    cipher: aes-256-gcm
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  -
-    name: "ss 新西兰+V2CROSS.COM (2)"
-    type: ss
-    server: "202.50.253.45"
-    port: 19999
-    cipher: aes-256-gcm
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  -
     name: "vmess 🇺🇸 美国 USA 3 (2)"
     type: vmess
     server: "76.9.109.17"
@@ -68,18 +52,6 @@ proxies:
     type: vless
     uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
     flow: xtls-rprx-vision
-  -
-    name: "vmess 乌克兰 V2CROSS.COM (6)"
-    type: vmess
-    server: "178.93.212.51"
-    port: 11371
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    alterId: 0
-    cipher: auto
-    udp: true
-    tls: true
-    servername: xmfhlpy.com
-    skip-cert-verify: false
   -
     name: "vmess 🇨🇦 加拿大 CAN 3"
     type: vmess
@@ -109,10 +81,33 @@ proxies:
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
   -
+    name: "vless 🇮🇹 意大利 ITA"
+    server: "202.50.253.106"
+    port: 52014
+    udp: true
+    skip-cert-verify: false
+    tls: true
+    servername: cloudflare.com
+    reality-opts:
+      public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+      short-id: d4b7e8c1a9f2b3e5
+    client-fingerprint: random
+    type: vless
+    uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+    flow: xtls-rprx-vision
+  -
     name: "ss 🇮🇹IT-202.50.253.45-0187"
     type: ss
     server: "202.50.253.45"
     port: 2999
+    cipher: aes-256-gcm
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  -
+    name: "ss 新西兰+V2CROSS.COM (5)"
+    type: ss
+    server: "202.50.253.54"
+    port: 19999
     cipher: aes-256-gcm
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
@@ -132,13 +127,17 @@ proxies:
     uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
     flow: xtls-rprx-vision
   -
-    name: "ss 新西兰+V2CROSS.COM (5)"
-    type: ss
-    server: "202.50.253.54"
-    port: 19999
-    cipher: aes-256-gcm
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    name: "vmess 乌克兰 V2CROSS.COM (6)"
+    type: vmess
+    server: "178.93.212.51"
+    port: 11371
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
     udp: true
+    tls: true
+    servername: xmfhlpy.com
+    skip-cert-verify: false
   -
     name: "ss 🏳[www.v2nodes.com] ss- #2"
     type: ss
@@ -156,20 +155,21 @@ proxies:
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
   -
-    name: "vless 🇮🇹 意大利 ITA"
-    server: "202.50.253.106"
-    port: 52014
+    name: "ss 🇮🇹IT-202.50.253.18-0183"
+    type: ss
+    server: "202.50.253.18"
+    port: 19999
+    cipher: aes-256-gcm
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
-    skip-cert-verify: false
-    tls: true
-    servername: cloudflare.com
-    reality-opts:
-      public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-      short-id: d4b7e8c1a9f2b3e5
-    client-fingerprint: random
-    type: vless
-    uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-    flow: xtls-rprx-vision
+  -
+    name: "ss 意大利 @ripaojiedian"
+    type: ss
+    server: "202.50.253.63"
+    port: 19999
+    cipher: aes-256-gcm
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
 proxy-groups:
   -
     name: PROXY
@@ -178,20 +178,20 @@ proxy-groups:
       - AUTO
       - "ss 🇮🇹IT-202.50.253.119-0215"
       - "ss 🇪🇸 西班牙 ESP #2"
-      - "ss 🇮🇹IT-202.50.253.18-0183"
-      - "ss 新西兰+V2CROSS.COM (2)"
       - "vmess 🇺🇸 美国 USA 3 (2)"
       - "vless 🇺🇸 美国 USA (83)"
-      - "vmess 乌克兰 V2CROSS.COM (6)"
       - "vmess 🇨🇦 加拿大 CAN 3"
       - "ss 🇮🇹 意大利 ITA (11)"
       - "ss 🇺🇸[www.v2nodes.com] ss-US-1625... #13"
+      - "vless 🇮🇹 意大利 ITA"
       - "ss 🇮🇹IT-202.50.253.45-0187"
-      - "vless 🇪🇸 西班牙 ESP (6)"
       - "ss 新西兰+V2CROSS.COM (5)"
+      - "vless 🇪🇸 西班牙 ESP (6)"
+      - "vmess 乌克兰 V2CROSS.COM (6)"
       - "ss 🏳[www.v2nodes.com] ss- #2"
       - "ss 🇮🇹 意大利 ITA (10)"
-      - "vless 🇮🇹 意大利 ITA"
+      - "ss 🇮🇹IT-202.50.253.18-0183"
+      - "ss 意大利 @ripaojiedian"
   -
     name: AUTO
     type: url-test
@@ -202,20 +202,20 @@ proxy-groups:
     proxies:
       - "ss 🇮🇹IT-202.50.253.119-0215"
       - "ss 🇪🇸 西班牙 ESP #2"
-      - "ss 🇮🇹IT-202.50.253.18-0183"
-      - "ss 新西兰+V2CROSS.COM (2)"
       - "vmess 🇺🇸 美国 USA 3 (2)"
       - "vless 🇺🇸 美国 USA (83)"
-      - "vmess 乌克兰 V2CROSS.COM (6)"
       - "vmess 🇨🇦 加拿大 CAN 3"
       - "ss 🇮🇹 意大利 ITA (11)"
       - "ss 🇺🇸[www.v2nodes.com] ss-US-1625... #13"
+      - "vless 🇮🇹 意大利 ITA"
       - "ss 🇮🇹IT-202.50.253.45-0187"
-      - "vless 🇪🇸 西班牙 ESP (6)"
       - "ss 新西兰+V2CROSS.COM (5)"
+      - "vless 🇪🇸 西班牙 ESP (6)"
+      - "vmess 乌克兰 V2CROSS.COM (6)"
       - "ss 🏳[www.v2nodes.com] ss- #2"
       - "ss 🇮🇹 意大利 ITA (10)"
-      - "vless 🇮🇹 意大利 ITA"
+      - "ss 🇮🇹IT-202.50.253.18-0183"
+      - "ss 意大利 @ripaojiedian"
 rules:
   - "IP-CIDR,127.0.0.0/8,DIRECT,no-resolve"
   - "IP-CIDR,10.0.0.0/8,DIRECT,no-resolve"
