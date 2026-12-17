@@ -10,14 +10,6 @@ profile:
   store-selected: true
 proxies:
   -
-    name: "ss 🇮🇹 意大利 ITA (3)"
-    type: ss
-    server: "202.50.253.54"
-    port: 19999
-    cipher: aes-256-gcm
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  -
     name: "hysteria 🇫🇷_FR_法国_IPV4"
     type: hysteria
     server: "62.210.124.132"
@@ -29,22 +21,6 @@ proxies:
     up: "11 Mbps"
     down: "55 Mbps"
     sni: bing.com
-  -
-    name: "ss 意大利2 @ripaojiedian"
-    type: ss
-    server: "202.50.253.18"
-    port: 19999
-    cipher: aes-256-gcm
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  -
-    name: "ss 意大利 @ripaojiedian"
-    type: ss
-    server: "202.50.253.63"
-    port: 19999
-    cipher: aes-256-gcm
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
   -
     name: "ss 🇮🇹 意大利 ITA (10)"
     type: ss
@@ -86,9 +62,9 @@ proxies:
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
   -
-    name: "ss 🇮🇹 意大利 ITA (5)"
+    name: "ss 🇮🇹IT-202.50.253.18-0183"
     type: ss
-    server: "202.50.253.36"
+    server: "202.50.253.18"
     port: 19999
     cipher: aes-256-gcm
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
@@ -134,9 +110,33 @@ proxies:
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
   -
+    name: "ss 🇮🇹 意大利 ITA (5)"
+    type: ss
+    server: "202.50.253.36"
+    port: 19999
+    cipher: aes-256-gcm
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  -
     name: "ss 🇮🇹IT-202.50.253.81-0202"
     type: ss
     server: "202.50.253.81"
+    port: 19999
+    cipher: aes-256-gcm
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  -
+    name: "ss 🇮🇹IT-202.50.253.45-0213"
+    type: ss
+    server: "202.50.253.45"
+    port: 19999
+    cipher: aes-256-gcm
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  -
+    name: "ss 🇮🇹 意大利 ITA (9)"
+    type: ss
+    server: "202.50.253.119"
     port: 19999
     cipher: aes-256-gcm
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
@@ -147,22 +147,22 @@ proxy-groups:
     type: select
     proxies:
       - AUTO
-      - "ss 🇮🇹 意大利 ITA (3)"
       - "hysteria 🇫🇷_FR_法国_IPV4"
-      - "ss 意大利2 @ripaojiedian"
-      - "ss 意大利 @ripaojiedian"
       - "ss 🇮🇹 意大利 ITA (10)"
       - "ss 🇮🇹IT-202.50.253.72-0198"
       - "ss 🇮🇹 意大利 ITA (7)"
       - "ss 🇮🇹IT-202.50.253.99-0186"
       - "ss 🇮🇹IT-202.50.253.63-0195"
-      - "ss 🇮🇹 意大利 ITA (5)"
+      - "ss 🇮🇹IT-202.50.253.18-0183"
       - "ss 🇮🇹 意大利 ITA (8)"
       - "ss 🇮🇹 意大利 ITA (6)"
       - "ss 新西兰+V2CROSS.COM (4)"
       - "ss 新西兰+V2CROSS.COM (2)"
       - "ss 新西兰+V2CROSS.COM"
+      - "ss 🇮🇹 意大利 ITA (5)"
       - "ss 🇮🇹IT-202.50.253.81-0202"
+      - "ss 🇮🇹IT-202.50.253.45-0213"
+      - "ss 🇮🇹 意大利 ITA (9)"
   -
     name: AUTO
     type: url-test
@@ -171,22 +171,22 @@ proxy-groups:
     tolerance: 150
     lazy: false
     proxies:
-      - "ss 🇮🇹 意大利 ITA (3)"
       - "hysteria 🇫🇷_FR_法国_IPV4"
-      - "ss 意大利2 @ripaojiedian"
-      - "ss 意大利 @ripaojiedian"
       - "ss 🇮🇹 意大利 ITA (10)"
       - "ss 🇮🇹IT-202.50.253.72-0198"
       - "ss 🇮🇹 意大利 ITA (7)"
       - "ss 🇮🇹IT-202.50.253.99-0186"
       - "ss 🇮🇹IT-202.50.253.63-0195"
-      - "ss 🇮🇹 意大利 ITA (5)"
+      - "ss 🇮🇹IT-202.50.253.18-0183"
       - "ss 🇮🇹 意大利 ITA (8)"
       - "ss 🇮🇹 意大利 ITA (6)"
       - "ss 新西兰+V2CROSS.COM (4)"
       - "ss 新西兰+V2CROSS.COM (2)"
       - "ss 新西兰+V2CROSS.COM"
+      - "ss 🇮🇹 意大利 ITA (5)"
       - "ss 🇮🇹IT-202.50.253.81-0202"
+      - "ss 🇮🇹IT-202.50.253.45-0213"
+      - "ss 🇮🇹 意大利 ITA (9)"
 rules:
   - "IP-CIDR,127.0.0.0/8,DIRECT,no-resolve"
   - "IP-CIDR,10.0.0.0/8,DIRECT,no-resolve"
