@@ -58,6 +58,14 @@ proxies:
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
   -
+    name: "ss 🇮🇹IT-202.50.253.119-0215"
+    type: ss
+    server: "202.50.253.119"
+    port: 19999
+    cipher: aes-256-gcm
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  -
     name: "ss 🇮🇹 意大利 ITA (3)"
     type: ss
     server: "202.50.253.54"
@@ -141,18 +149,10 @@ proxies:
     uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
     flow: xtls-rprx-vision
   -
-    name: "ss 🇮🇹IT-202.50.253.72-0198"
+    name: "ss 🇮🇹IT-202.50.253.45-0187"
     type: ss
-    server: "202.50.253.72"
-    port: 19999
-    cipher: aes-256-gcm
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  -
-    name: "ss 🇮🇹 意大利 ITA (9)"
-    type: ss
-    server: "202.50.253.119"
-    port: 19999
+    server: "202.50.253.45"
+    port: 2999
     cipher: aes-256-gcm
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
@@ -167,6 +167,7 @@ proxy-groups:
       - "ss 🇪🇸 西班牙 ESP #2"
       - "ss 新西兰+V2CROSS.COM (4)"
       - "ss 🇮🇹IT-202.50.253.45-0213"
+      - "ss 🇮🇹IT-202.50.253.119-0215"
       - "ss 🇮🇹 意大利 ITA (3)"
       - "ss 新西兰+V2CROSS.COM (2)"
       - "ss 🇮🇹 意大利 ITA (10)"
@@ -176,8 +177,7 @@ proxy-groups:
       - "ss 🇮🇹 意大利 ITA (2)"
       - "vmess 🇮🇹 意大利 ITA"
       - "vless 🇮🇹 意大利 ITA"
-      - "ss 🇮🇹IT-202.50.253.72-0198"
-      - "ss 🇮🇹 意大利 ITA (9)"
+      - "ss 🇮🇹IT-202.50.253.45-0187"
   -
     name: AUTO
     type: url-test
@@ -191,6 +191,7 @@ proxy-groups:
       - "ss 🇪🇸 西班牙 ESP #2"
       - "ss 新西兰+V2CROSS.COM (4)"
       - "ss 🇮🇹IT-202.50.253.45-0213"
+      - "ss 🇮🇹IT-202.50.253.119-0215"
       - "ss 🇮🇹 意大利 ITA (3)"
       - "ss 新西兰+V2CROSS.COM (2)"
       - "ss 🇮🇹 意大利 ITA (10)"
@@ -200,8 +201,7 @@ proxy-groups:
       - "ss 🇮🇹 意大利 ITA (2)"
       - "vmess 🇮🇹 意大利 ITA"
       - "vless 🇮🇹 意大利 ITA"
-      - "ss 🇮🇹IT-202.50.253.72-0198"
-      - "ss 🇮🇹 意大利 ITA (9)"
+      - "ss 🇮🇹IT-202.50.253.45-0187"
 rules:
   - "IP-CIDR,127.0.0.0/8,DIRECT,no-resolve"
   - "IP-CIDR,10.0.0.0/8,DIRECT,no-resolve"
