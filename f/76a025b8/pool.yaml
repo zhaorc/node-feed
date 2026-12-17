@@ -22,22 +22,6 @@ proxies:
     down: "55 Mbps"
     sni: bing.com
   -
-    name: "ss 🇮🇹IT-202.50.253.18-0183"
-    type: ss
-    server: "202.50.253.18"
-    port: 19999
-    cipher: aes-256-gcm
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  -
-    name: "ss 新西兰+V2CROSS.COM (4)"
-    type: ss
-    server: "202.50.253.81"
-    port: 19999
-    cipher: aes-256-gcm
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  -
     name: "ss 🇮🇹 意大利 ITA (3)"
     type: ss
     server: "202.50.253.54"
@@ -46,9 +30,9 @@ proxies:
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
   -
-    name: "ss 新西兰+V2CROSS.COM"
+    name: "ss 🇮🇹 意大利 ITA (9)"
     type: ss
-    server: "202.50.253.36"
+    server: "202.50.253.119"
     port: 19999
     cipher: aes-256-gcm
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
@@ -57,6 +41,14 @@ proxies:
     name: "ss 🇪🇸 西班牙 ESP #2"
     type: ss
     server: "93.177.115.81"
+    port: 19999
+    cipher: aes-256-gcm
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  -
+    name: "ss 🇮🇹IT-202.50.253.18-0183"
+    type: ss
+    server: "202.50.253.18"
     port: 19999
     cipher: aes-256-gcm
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
@@ -82,13 +74,25 @@ proxies:
     servername: xmfhlpy.com
     skip-cert-verify: false
   -
-    name: "ss 🇮🇹 意大利 ITA (9)"
+    name: "ss 🇪🇸 西班牙 ESP"
     type: ss
-    server: "202.50.253.119"
+    server: "93.177.115.81"
     port: 19999
     cipher: aes-256-gcm
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
+  -
+    name: "hysteria 🇺🇸_US_美国_IPV4 (2)"
+    type: hysteria
+    server: "137.175.82.41"
+    port: 20022
+    auth-str: dongtaiwang.com
+    alpn:
+      - h3
+    skip-cert-verify: true
+    up: "11 Mbps"
+    down: "55 Mbps"
+    sni: bing.com
   -
     name: "ss 🇮🇹 意大利 ITA (7)"
     type: ss
@@ -110,17 +114,29 @@ proxies:
     servername: xmfhlpy.com
     skip-cert-verify: false
   -
-    name: "hysteria 🇺🇸_US_美国_IPV4 (2)"
-    type: hysteria
-    server: "137.175.82.41"
-    port: 20022
-    auth-str: dongtaiwang.com
-    alpn:
-      - h3
-    skip-cert-verify: true
-    up: "11 Mbps"
-    down: "55 Mbps"
-    sni: bing.com
+    name: "ss 新西兰+V2CROSS.COM (4)"
+    type: ss
+    server: "202.50.253.81"
+    port: 19999
+    cipher: aes-256-gcm
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  -
+    name: "ss 新西兰+V2CROSS.COM"
+    type: ss
+    server: "202.50.253.36"
+    port: 19999
+    cipher: aes-256-gcm
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  -
+    name: "ss 🇮🇹IT-202.50.253.36-0177"
+    type: ss
+    server: "202.50.253.36"
+    port: 19999
+    cipher: aes-256-gcm
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
   -
     name: "ss 🇮🇹IT-202.50.253.99-0186"
     type: ss
@@ -130,25 +146,9 @@ proxies:
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
   -
-    name: "ss 🇮🇹IT-202.50.253.72-0198"
+    name: "ss 🇮🇹IT-202.50.253.81-0202"
     type: ss
-    server: "202.50.253.72"
-    port: 19999
-    cipher: aes-256-gcm
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  -
-    name: "ss 🇮🇹 意大利 ITA (2)"
-    type: ss
-    server: "202.50.253.99"
-    port: 19999
-    cipher: aes-256-gcm
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  -
-    name: "ss 🇪🇸 西班牙 ESP"
-    type: ss
-    server: "93.177.115.81"
+    server: "202.50.253.81"
     port: 19999
     cipher: aes-256-gcm
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
@@ -160,21 +160,21 @@ proxy-groups:
     proxies:
       - AUTO
       - "hysteria 🇫🇷_FR_法国_IPV4"
-      - "ss 🇮🇹IT-202.50.253.18-0183"
-      - "ss 新西兰+V2CROSS.COM (4)"
       - "ss 🇮🇹 意大利 ITA (3)"
-      - "ss 新西兰+V2CROSS.COM"
+      - "ss 🇮🇹 意大利 ITA (9)"
       - "ss 🇪🇸 西班牙 ESP #2"
+      - "ss 🇮🇹IT-202.50.253.18-0183"
       - "ss 🇮🇹 意大利 ITA (8)"
       - "vmess 🇮🇹 意大利 ITA"
-      - "ss 🇮🇹 意大利 ITA (9)"
+      - "ss 🇪🇸 西班牙 ESP"
+      - "hysteria 🇺🇸_US_美国_IPV4 (2)"
       - "ss 🇮🇹 意大利 ITA (7)"
       - "vmess 🇸🇰 斯洛伐克 SVK"
-      - "hysteria 🇺🇸_US_美国_IPV4 (2)"
+      - "ss 新西兰+V2CROSS.COM (4)"
+      - "ss 新西兰+V2CROSS.COM"
+      - "ss 🇮🇹IT-202.50.253.36-0177"
       - "ss 🇮🇹IT-202.50.253.99-0186"
-      - "ss 🇮🇹IT-202.50.253.72-0198"
-      - "ss 🇮🇹 意大利 ITA (2)"
-      - "ss 🇪🇸 西班牙 ESP"
+      - "ss 🇮🇹IT-202.50.253.81-0202"
   -
     name: AUTO
     type: url-test
@@ -184,21 +184,21 @@ proxy-groups:
     lazy: false
     proxies:
       - "hysteria 🇫🇷_FR_法国_IPV4"
-      - "ss 🇮🇹IT-202.50.253.18-0183"
-      - "ss 新西兰+V2CROSS.COM (4)"
       - "ss 🇮🇹 意大利 ITA (3)"
-      - "ss 新西兰+V2CROSS.COM"
+      - "ss 🇮🇹 意大利 ITA (9)"
       - "ss 🇪🇸 西班牙 ESP #2"
+      - "ss 🇮🇹IT-202.50.253.18-0183"
       - "ss 🇮🇹 意大利 ITA (8)"
       - "vmess 🇮🇹 意大利 ITA"
-      - "ss 🇮🇹 意大利 ITA (9)"
+      - "ss 🇪🇸 西班牙 ESP"
+      - "hysteria 🇺🇸_US_美国_IPV4 (2)"
       - "ss 🇮🇹 意大利 ITA (7)"
       - "vmess 🇸🇰 斯洛伐克 SVK"
-      - "hysteria 🇺🇸_US_美国_IPV4 (2)"
+      - "ss 新西兰+V2CROSS.COM (4)"
+      - "ss 新西兰+V2CROSS.COM"
+      - "ss 🇮🇹IT-202.50.253.36-0177"
       - "ss 🇮🇹IT-202.50.253.99-0186"
-      - "ss 🇮🇹IT-202.50.253.72-0198"
-      - "ss 🇮🇹 意大利 ITA (2)"
-      - "ss 🇪🇸 西班牙 ESP"
+      - "ss 🇮🇹IT-202.50.253.81-0202"
 rules:
   - "IP-CIDR,127.0.0.0/8,DIRECT,no-resolve"
   - "IP-CIDR,10.0.0.0/8,DIRECT,no-resolve"
