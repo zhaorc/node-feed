@@ -46,18 +46,6 @@ proxies:
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
   -
-    name: "hysteria 🇺🇸_US_美国_IPV4"
-    type: hysteria
-    server: "137.175.82.42"
-    port: 20022
-    auth-str: dongtaiwang.com
-    alpn:
-      - h3
-    skip-cert-verify: true
-    up: "20 Mbps"
-    down: "20 Mbps"
-    sni: bing.com
-  -
     name: "ss 🇮🇹IT-202.50.253.45-0213"
     type: ss
     server: "202.50.253.45"
@@ -131,7 +119,6 @@ proxy-groups:
       - "ss 🇮🇹 意大利 ITA (5)"
       - "ss 🇮🇹IT-202.50.253.72-0198"
       - "ss 新西兰+V2CROSS.COM (5)"
-      - "hysteria 🇺🇸_US_美国_IPV4"
       - "ss 🇮🇹IT-202.50.253.45-0213"
       - "ss 🇮🇹 意大利 ITA (3)"
       - "ss 新西兰+V2CROSS.COM (2)"
@@ -152,7 +139,6 @@ proxy-groups:
       - "ss 🇮🇹 意大利 ITA (5)"
       - "ss 🇮🇹IT-202.50.253.72-0198"
       - "ss 新西兰+V2CROSS.COM (5)"
-      - "hysteria 🇺🇸_US_美国_IPV4"
       - "ss 🇮🇹IT-202.50.253.45-0213"
       - "ss 🇮🇹 意大利 ITA (3)"
       - "ss 新西兰+V2CROSS.COM (2)"
