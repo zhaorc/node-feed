@@ -22,9 +22,17 @@ proxies:
     down: "55 Mbps"
     sni: bing.com
   -
-    name: "ss 🇮🇹IT-202.50.253.72-0198"
+    name: "ss 新西兰+V2CROSS.COM"
     type: ss
-    server: "202.50.253.72"
+    server: "202.50.253.36"
+    port: 19999
+    cipher: aes-256-gcm
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  -
+    name: "ss 🇮🇹IT-202.50.253.99-0186"
+    type: ss
+    server: "202.50.253.99"
     port: 19999
     cipher: aes-256-gcm
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
@@ -33,22 +41,6 @@ proxies:
     name: "ss 新西兰+V2CROSS.COM (5)"
     type: ss
     server: "202.50.253.54"
-    port: 19999
-    cipher: aes-256-gcm
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  -
-    name: "ss 🇮🇹IT-202.50.253.54-0196"
-    type: ss
-    server: "202.50.253.54"
-    port: 19999
-    cipher: aes-256-gcm
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  -
-    name: "ss 新西兰+V2CROSS.COM"
-    type: ss
-    server: "202.50.253.36"
     port: 19999
     cipher: aes-256-gcm
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
@@ -78,9 +70,25 @@ proxies:
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
   -
+    name: "ss 🇮🇹IT-202.50.253.72-0198"
+    type: ss
+    server: "202.50.253.72"
+    port: 19999
+    cipher: aes-256-gcm
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  -
     name: "ss 新西兰+V2CROSS.COM (4)"
     type: ss
     server: "202.50.253.81"
+    port: 19999
+    cipher: aes-256-gcm
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  -
+    name: "ss 🇮🇹IT-202.50.253.54-0196"
+    type: ss
+    server: "202.50.253.54"
     port: 19999
     cipher: aes-256-gcm
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
@@ -128,14 +136,15 @@ proxy-groups:
     proxies:
       - AUTO
       - "hysteria 🇫🇷_FR_法国_IPV4"
-      - "ss 🇮🇹IT-202.50.253.72-0198"
-      - "ss 新西兰+V2CROSS.COM (5)"
-      - "ss 🇮🇹IT-202.50.253.54-0196"
       - "ss 新西兰+V2CROSS.COM"
+      - "ss 🇮🇹IT-202.50.253.99-0186"
+      - "ss 新西兰+V2CROSS.COM (5)"
       - "ss 🇮🇹IT-202.50.253.119-0215"
       - "ss 🇮🇹 意大利 ITA (2)"
       - "ss 🏳[www.v2nodes.com] ss- #2"
+      - "ss 🇮🇹IT-202.50.253.72-0198"
       - "ss 新西兰+V2CROSS.COM (4)"
+      - "ss 🇮🇹IT-202.50.253.54-0196"
       - "ss 🇮🇹IT-202.50.253.45-0213"
       - "ss 新西兰+V2CROSS.COM (2)"
       - "vmess 🇺🇸 美国 USA 21"
@@ -149,14 +158,15 @@ proxy-groups:
     lazy: false
     proxies:
       - "hysteria 🇫🇷_FR_法国_IPV4"
-      - "ss 🇮🇹IT-202.50.253.72-0198"
-      - "ss 新西兰+V2CROSS.COM (5)"
-      - "ss 🇮🇹IT-202.50.253.54-0196"
       - "ss 新西兰+V2CROSS.COM"
+      - "ss 🇮🇹IT-202.50.253.99-0186"
+      - "ss 新西兰+V2CROSS.COM (5)"
       - "ss 🇮🇹IT-202.50.253.119-0215"
       - "ss 🇮🇹 意大利 ITA (2)"
       - "ss 🏳[www.v2nodes.com] ss- #2"
+      - "ss 🇮🇹IT-202.50.253.72-0198"
       - "ss 新西兰+V2CROSS.COM (4)"
+      - "ss 🇮🇹IT-202.50.253.54-0196"
       - "ss 🇮🇹IT-202.50.253.45-0213"
       - "ss 新西兰+V2CROSS.COM (2)"
       - "vmess 🇺🇸 美国 USA 21"
