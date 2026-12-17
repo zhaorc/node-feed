@@ -22,17 +22,25 @@ proxies:
     down: "55 Mbps"
     sni: bing.com
   -
-    name: "ss 🇮🇹IT-202.50.253.18-0183"
+    name: "ss 🇮🇹 意大利 ITA (5)"
     type: ss
-    server: "202.50.253.18"
+    server: "202.50.253.36"
     port: 19999
     cipher: aes-256-gcm
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
   -
-    name: "ss 🇮🇹 意大利 ITA (7)"
+    name: "ss 🇮🇹IT-202.50.253.72-0198"
     type: ss
-    server: "202.50.253.81"
+    server: "202.50.253.72"
+    port: 19999
+    cipher: aes-256-gcm
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  -
+    name: "ss 新西兰+V2CROSS.COM (5)"
+    type: ss
+    server: "202.50.253.54"
     port: 19999
     cipher: aes-256-gcm
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
@@ -58,26 +66,10 @@ proxies:
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
   -
-    name: "ss 🇮🇹 意大利 ITA (8)"
-    type: ss
-    server: "202.50.253.72"
-    port: 19999
-    cipher: aes-256-gcm
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  -
     name: "ss 🇮🇹 意大利 ITA (3)"
     type: ss
     server: "202.50.253.54"
     port: 19999
-    cipher: aes-256-gcm
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  -
-    name: "ss 🇮🇹IT-202.50.253.45-0187"
-    type: ss
-    server: "202.50.253.45"
-    port: 2999
     cipher: aes-256-gcm
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
@@ -90,17 +82,17 @@ proxies:
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
   -
-    name: "ss 🇮🇹IT-202.50.253.81-0202"
+    name: "ss 🇮🇹IT-202.50.253.54-0196"
     type: ss
-    server: "202.50.253.81"
+    server: "202.50.253.54"
     port: 19999
     cipher: aes-256-gcm
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
   -
-    name: "ss 🇮🇹 意大利 ITA (9)"
+    name: "ss 新西兰+V2CROSS.COM"
     type: ss
-    server: "202.50.253.119"
+    server: "202.50.253.36"
     port: 19999
     cipher: aes-256-gcm
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
@@ -122,40 +114,13 @@ proxies:
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
   -
-    name: "vless 🇮🇹 意大利 ITA"
-    server: "202.50.253.106"
-    port: 52014
-    udp: true
-    skip-cert-verify: false
-    tls: true
-    servername: cloudflare.com
-    reality-opts:
-      public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-      short-id: d4b7e8c1a9f2b3e5
-    client-fingerprint: random
-    type: vless
-    uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-    flow: xtls-rprx-vision
-  -
-    name: "ss 🇮🇹IT-202.50.253.99-0186"
+    name: "ss 新西兰+V2CROSS.COM (4)"
     type: ss
-    server: "202.50.253.99"
+    server: "202.50.253.81"
     port: 19999
     cipher: aes-256-gcm
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
-  -
-    name: "vmess 🇸🇰 斯洛伐克 SVK"
-    type: vmess
-    server: "217.79.119.67"
-    port: 1270
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    alterId: 0
-    cipher: auto
-    udp: true
-    tls: true
-    servername: xmfhlpy.com
-    skip-cert-verify: false
 proxy-groups:
   -
     name: PROXY
@@ -163,21 +128,18 @@ proxy-groups:
     proxies:
       - AUTO
       - "hysteria 🇫🇷_FR_法国_IPV4"
-      - "ss 🇮🇹IT-202.50.253.18-0183"
-      - "ss 🇮🇹 意大利 ITA (7)"
+      - "ss 🇮🇹 意大利 ITA (5)"
+      - "ss 🇮🇹IT-202.50.253.72-0198"
+      - "ss 新西兰+V2CROSS.COM (5)"
       - "hysteria 🇺🇸_US_美国_IPV4"
       - "ss 🇮🇹IT-202.50.253.45-0213"
-      - "ss 🇮🇹 意大利 ITA (8)"
       - "ss 🇮🇹 意大利 ITA (3)"
-      - "ss 🇮🇹IT-202.50.253.45-0187"
       - "ss 新西兰+V2CROSS.COM (2)"
-      - "ss 🇮🇹IT-202.50.253.81-0202"
-      - "ss 🇮🇹 意大利 ITA (9)"
+      - "ss 🇮🇹IT-202.50.253.54-0196"
+      - "ss 新西兰+V2CROSS.COM"
       - "ss 🇮🇹 意大利 ITA (2)"
       - "ss 🇪🇸 西班牙 ESP #2"
-      - "vless 🇮🇹 意大利 ITA"
-      - "ss 🇮🇹IT-202.50.253.99-0186"
-      - "vmess 🇸🇰 斯洛伐克 SVK"
+      - "ss 新西兰+V2CROSS.COM (4)"
   -
     name: AUTO
     type: url-test
@@ -187,21 +149,18 @@ proxy-groups:
     lazy: false
     proxies:
       - "hysteria 🇫🇷_FR_法国_IPV4"
-      - "ss 🇮🇹IT-202.50.253.18-0183"
-      - "ss 🇮🇹 意大利 ITA (7)"
+      - "ss 🇮🇹 意大利 ITA (5)"
+      - "ss 🇮🇹IT-202.50.253.72-0198"
+      - "ss 新西兰+V2CROSS.COM (5)"
       - "hysteria 🇺🇸_US_美国_IPV4"
       - "ss 🇮🇹IT-202.50.253.45-0213"
-      - "ss 🇮🇹 意大利 ITA (8)"
       - "ss 🇮🇹 意大利 ITA (3)"
-      - "ss 🇮🇹IT-202.50.253.45-0187"
       - "ss 新西兰+V2CROSS.COM (2)"
-      - "ss 🇮🇹IT-202.50.253.81-0202"
-      - "ss 🇮🇹 意大利 ITA (9)"
+      - "ss 🇮🇹IT-202.50.253.54-0196"
+      - "ss 新西兰+V2CROSS.COM"
       - "ss 🇮🇹 意大利 ITA (2)"
       - "ss 🇪🇸 西班牙 ESP #2"
-      - "vless 🇮🇹 意大利 ITA"
-      - "ss 🇮🇹IT-202.50.253.99-0186"
-      - "vmess 🇸🇰 斯洛伐克 SVK"
+      - "ss 新西兰+V2CROSS.COM (4)"
 rules:
   - "IP-CIDR,127.0.0.0/8,DIRECT,no-resolve"
   - "IP-CIDR,10.0.0.0/8,DIRECT,no-resolve"
