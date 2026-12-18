@@ -10,50 +10,6 @@ profile:
   store-selected: true
 proxies:
   -
-    name: "vmess 🇺🇸 美国 USA 3 (2)"
-    type: vmess
-    server: "76.9.109.17"
-    port: 1270
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    alterId: 0
-    cipher: auto
-    udp: true
-    tls: true
-    servername: xmfhlpy.com
-    skip-cert-verify: false
-  -
-    name: "vmess 乌克兰 V2CROSS.COM (14)"
-    type: vmess
-    server: "178.93.212.69"
-    port: 11371
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    alterId: 0
-    cipher: auto
-    udp: true
-    tls: true
-    servername: xmfhlpy.com
-    skip-cert-verify: false
-  -
-    name: "vmess 🇨🇦 加拿大 CAN 3"
-    type: vmess
-    server: "178.93.212.195"
-    port: 11371
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    alterId: 0
-    cipher: auto
-    udp: true
-    tls: true
-    servername: xmfhlpy.com
-    skip-cert-verify: false
-  -
-    name: "ss 🇺🇸[www.v2nodes.com] ss-US-1625... #13"
-    type: ss
-    server: "76.9.109.54"
-    port: 19999
-    cipher: aes-256-gcm
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  -
     name: "ss 🇮🇹 意大利 ITA (9)"
     type: ss
     server: "202.50.253.119"
@@ -62,18 +18,10 @@ proxies:
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
   -
-    name: "ss 🇮🇹IT-202.50.253.119-0215"
-    type: ss
-    server: "202.50.253.119"
-    port: 19999
-    cipher: aes-256-gcm
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  -
-    name: "ss 🇮🇹 意大利 ITA (11)"
+    name: "ss 新西兰+V2CROSS.COM"
     type: ss
     server: "202.50.253.36"
-    port: 2999
+    port: 19999
     cipher: aes-256-gcm
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
@@ -113,17 +61,9 @@ proxies:
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
   -
-    name: "ss 🇮🇹IT-202.50.253.45-0187"
-    type: ss
-    server: "202.50.253.45"
-    port: 2999
-    cipher: aes-256-gcm
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  -
-    name: "vmess 乌克兰 V2CROSS.COM (10)"
+    name: "vmess 乌克兰 V2CROSS.COM (14)"
     type: vmess
-    server: "178.93.212.78"
+    server: "178.93.212.69"
     port: 11371
     uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
     alterId: 0
@@ -145,13 +85,53 @@ proxies:
     servername: xmfhlpy.com
     skip-cert-verify: false
   -
-    name: "ss 新西兰+V2CROSS.COM"
+    name: "ss 🇮🇹IT-202.50.253.45-0187"
+    type: ss
+    server: "202.50.253.45"
+    port: 2999
+    cipher: aes-256-gcm
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  -
+    name: "vmess 乌克兰 V2CROSS.COM (9)"
+    type: vmess
+    server: "178.93.212.222"
+    port: 11371
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    udp: true
+    tls: true
+    servername: xmfhlpy.com
+    skip-cert-verify: false
+  -
+    name: "ss 🇮🇹 意大利 ITA (11)"
     type: ss
     server: "202.50.253.36"
+    port: 2999
+    cipher: aes-256-gcm
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  -
+    name: "ss 意大利 @ripaojiedian"
+    type: ss
+    server: "202.50.253.63"
     port: 19999
     cipher: aes-256-gcm
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
+  -
+    name: "vmess 乌克兰 V2CROSS.COM (15)"
+    type: vmess
+    server: "178.93.212.168"
+    port: 11371
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    udp: true
+    tls: true
+    servername: xmfhlpy.com
+    skip-cert-verify: false
   -
     name: "vmess 乌克兰 V2CROSS.COM (12)"
     type: vmess
@@ -165,8 +145,24 @@ proxies:
     servername: xmfhlpy.com
     skip-cert-verify: false
   -
-    name: "vless 🇺🇸 美国 USA (83)"
-    server: "76.9.109.79"
+    name: "ss 🇪🇸 西班牙 ESP"
+    type: ss
+    server: "93.177.115.81"
+    port: 19999
+    cipher: aes-256-gcm
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  -
+    name: "ss 🇮🇹IT-202.50.253.18-0183"
+    type: ss
+    server: "202.50.253.18"
+    port: 19999
+    cipher: aes-256-gcm
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  -
+    name: "vless 🇪🇸 西班牙 ESP (6)"
+    server: "93.177.115.7"
     port: 52014
     udp: true
     skip-cert-verify: false
@@ -185,22 +181,22 @@ proxy-groups:
     type: select
     proxies:
       - AUTO
-      - "vmess 🇺🇸 美国 USA 3 (2)"
-      - "vmess 乌克兰 V2CROSS.COM (14)"
-      - "vmess 🇨🇦 加拿大 CAN 3"
-      - "ss 🇺🇸[www.v2nodes.com] ss-US-1625... #13"
       - "ss 🇮🇹 意大利 ITA (9)"
-      - "ss 🇮🇹IT-202.50.253.119-0215"
-      - "ss 🇮🇹 意大利 ITA (11)"
+      - "ss 新西兰+V2CROSS.COM"
       - "vless 🇮🇹 意大利 ITA"
       - "vmess 🇸🇰 斯洛伐克 SVK"
       - "ss 🇮🇹 意大利 ITA (10)"
-      - "ss 🇮🇹IT-202.50.253.45-0187"
-      - "vmess 乌克兰 V2CROSS.COM (10)"
+      - "vmess 乌克兰 V2CROSS.COM (14)"
       - "vmess 乌克兰 V2CROSS.COM (13)"
-      - "ss 新西兰+V2CROSS.COM"
+      - "ss 🇮🇹IT-202.50.253.45-0187"
+      - "vmess 乌克兰 V2CROSS.COM (9)"
+      - "ss 🇮🇹 意大利 ITA (11)"
+      - "ss 意大利 @ripaojiedian"
+      - "vmess 乌克兰 V2CROSS.COM (15)"
       - "vmess 乌克兰 V2CROSS.COM (12)"
-      - "vless 🇺🇸 美国 USA (83)"
+      - "ss 🇪🇸 西班牙 ESP"
+      - "ss 🇮🇹IT-202.50.253.18-0183"
+      - "vless 🇪🇸 西班牙 ESP (6)"
   -
     name: AUTO
     type: url-test
@@ -209,22 +205,22 @@ proxy-groups:
     tolerance: 150
     lazy: false
     proxies:
-      - "vmess 🇺🇸 美国 USA 3 (2)"
-      - "vmess 乌克兰 V2CROSS.COM (14)"
-      - "vmess 🇨🇦 加拿大 CAN 3"
-      - "ss 🇺🇸[www.v2nodes.com] ss-US-1625... #13"
       - "ss 🇮🇹 意大利 ITA (9)"
-      - "ss 🇮🇹IT-202.50.253.119-0215"
-      - "ss 🇮🇹 意大利 ITA (11)"
+      - "ss 新西兰+V2CROSS.COM"
       - "vless 🇮🇹 意大利 ITA"
       - "vmess 🇸🇰 斯洛伐克 SVK"
       - "ss 🇮🇹 意大利 ITA (10)"
-      - "ss 🇮🇹IT-202.50.253.45-0187"
-      - "vmess 乌克兰 V2CROSS.COM (10)"
+      - "vmess 乌克兰 V2CROSS.COM (14)"
       - "vmess 乌克兰 V2CROSS.COM (13)"
-      - "ss 新西兰+V2CROSS.COM"
+      - "ss 🇮🇹IT-202.50.253.45-0187"
+      - "vmess 乌克兰 V2CROSS.COM (9)"
+      - "ss 🇮🇹 意大利 ITA (11)"
+      - "ss 意大利 @ripaojiedian"
+      - "vmess 乌克兰 V2CROSS.COM (15)"
       - "vmess 乌克兰 V2CROSS.COM (12)"
-      - "vless 🇺🇸 美国 USA (83)"
+      - "ss 🇪🇸 西班牙 ESP"
+      - "ss 🇮🇹IT-202.50.253.18-0183"
+      - "vless 🇪🇸 西班牙 ESP (6)"
 rules:
   - "IP-CIDR,127.0.0.0/8,DIRECT,no-resolve"
   - "IP-CIDR,10.0.0.0/8,DIRECT,no-resolve"
