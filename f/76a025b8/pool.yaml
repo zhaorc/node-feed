@@ -26,10 +26,42 @@ proxies:
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
   -
+    name: "ss 🇮🇹 意大利 ITA (6)"
+    type: ss
+    server: "202.50.253.45"
+    port: 19999
+    cipher: aes-256-gcm
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  -
+    name: "ss 🇪🇸 西班牙 ESP #2"
+    type: ss
+    server: "93.177.115.81"
+    port: 19999
+    cipher: aes-256-gcm
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  -
     name: "ss 🇮🇹 意大利 ITA (11)"
     type: ss
     server: "202.50.253.36"
     port: 2999
+    cipher: aes-256-gcm
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  -
+    name: "ss 🇪🇸 西班牙 ESP (3)"
+    type: ss
+    server: "93.177.115.45"
+    port: 19999
+    cipher: aes-256-gcm
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  -
+    name: "ss 🇮🇹IT-202.50.253.81-0202"
+    type: ss
+    server: "202.50.253.81"
+    port: 19999
     cipher: aes-256-gcm
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
@@ -57,33 +89,9 @@ proxies:
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
   -
-    name: "ss 🇮🇹IT-202.50.253.119-0215"
-    type: ss
-    server: "202.50.253.119"
-    port: 19999
-    cipher: aes-256-gcm
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  -
     name: "ss 🇮🇹 意大利 ITA (2)"
     type: ss
     server: "202.50.253.99"
-    port: 19999
-    cipher: aes-256-gcm
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  -
-    name: "ss 新西兰+V2CROSS.COM"
-    type: ss
-    server: "202.50.253.36"
-    port: 19999
-    cipher: aes-256-gcm
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  -
-    name: "ss 🇮🇹 意大利 ITA (3)"
-    type: ss
-    server: "202.50.253.54"
     port: 19999
     cipher: aes-256-gcm
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
@@ -97,6 +105,22 @@ proxies:
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
   -
+    name: "ss 🇮🇹IT-202.50.253.36-0177"
+    type: ss
+    server: "202.50.253.36"
+    port: 19999
+    cipher: aes-256-gcm
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  -
+    name: "ss 🇮🇹IT-202.50.253.119-0215"
+    type: ss
+    server: "202.50.253.119"
+    port: 19999
+    cipher: aes-256-gcm
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  -
     name: "ss 🇮🇹 意大利 ITA (5)"
     type: ss
     server: "202.50.253.36"
@@ -105,39 +129,15 @@ proxies:
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
   -
-    name: "ss 🇪🇸 西班牙 ESP #2"
+    name: "ss 新西兰+V2CROSS.COM"
     type: ss
-    server: "93.177.115.81"
-    port: 19999
-    cipher: aes-256-gcm
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  -
-    name: "ss 🇪🇸 西班牙 ESP (3)"
-    type: ss
-    server: "93.177.115.45"
+    server: "202.50.253.36"
     port: 19999
     cipher: aes-256-gcm
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
   -
     name: "ss 新西兰+V2CROSS.COM (5)"
-    type: ss
-    server: "202.50.253.54"
-    port: 19999
-    cipher: aes-256-gcm
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  -
-    name: "ss 🇮🇹 意大利 ITA (7)"
-    type: ss
-    server: "202.50.253.81"
-    port: 19999
-    cipher: aes-256-gcm
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  -
-    name: "ss 🇮🇹IT-202.50.253.54-0196"
     type: ss
     server: "202.50.253.54"
     port: 19999
@@ -152,20 +152,20 @@ proxy-groups:
       - AUTO
       - "ss 新西兰+V2CROSS.COM (2)"
       - "ss 🇮🇹 意大利 ITA (8)"
+      - "ss 🇮🇹 意大利 ITA (6)"
+      - "ss 🇪🇸 西班牙 ESP #2"
       - "ss 🇮🇹 意大利 ITA (11)"
+      - "ss 🇪🇸 西班牙 ESP (3)"
+      - "ss 🇮🇹IT-202.50.253.81-0202"
       - "vless 🇮🇹 意大利 ITA"
       - "ss 🇮🇹 意大利 ITA (9)"
-      - "ss 🇮🇹IT-202.50.253.119-0215"
       - "ss 🇮🇹 意大利 ITA (2)"
-      - "ss 新西兰+V2CROSS.COM"
-      - "ss 🇮🇹 意大利 ITA (3)"
       - "ss 🇮🇹IT-202.50.253.72-0198"
+      - "ss 🇮🇹IT-202.50.253.36-0177"
+      - "ss 🇮🇹IT-202.50.253.119-0215"
       - "ss 🇮🇹 意大利 ITA (5)"
-      - "ss 🇪🇸 西班牙 ESP #2"
-      - "ss 🇪🇸 西班牙 ESP (3)"
+      - "ss 新西兰+V2CROSS.COM"
       - "ss 新西兰+V2CROSS.COM (5)"
-      - "ss 🇮🇹 意大利 ITA (7)"
-      - "ss 🇮🇹IT-202.50.253.54-0196"
   -
     name: AUTO
     type: url-test
@@ -176,20 +176,20 @@ proxy-groups:
     proxies:
       - "ss 新西兰+V2CROSS.COM (2)"
       - "ss 🇮🇹 意大利 ITA (8)"
+      - "ss 🇮🇹 意大利 ITA (6)"
+      - "ss 🇪🇸 西班牙 ESP #2"
       - "ss 🇮🇹 意大利 ITA (11)"
+      - "ss 🇪🇸 西班牙 ESP (3)"
+      - "ss 🇮🇹IT-202.50.253.81-0202"
       - "vless 🇮🇹 意大利 ITA"
       - "ss 🇮🇹 意大利 ITA (9)"
-      - "ss 🇮🇹IT-202.50.253.119-0215"
       - "ss 🇮🇹 意大利 ITA (2)"
-      - "ss 新西兰+V2CROSS.COM"
-      - "ss 🇮🇹 意大利 ITA (3)"
       - "ss 🇮🇹IT-202.50.253.72-0198"
+      - "ss 🇮🇹IT-202.50.253.36-0177"
+      - "ss 🇮🇹IT-202.50.253.119-0215"
       - "ss 🇮🇹 意大利 ITA (5)"
-      - "ss 🇪🇸 西班牙 ESP #2"
-      - "ss 🇪🇸 西班牙 ESP (3)"
+      - "ss 新西兰+V2CROSS.COM"
       - "ss 新西兰+V2CROSS.COM (5)"
-      - "ss 🇮🇹 意大利 ITA (7)"
-      - "ss 🇮🇹IT-202.50.253.54-0196"
 rules:
   - "IP-CIDR,127.0.0.0/8,DIRECT,no-resolve"
   - "IP-CIDR,10.0.0.0/8,DIRECT,no-resolve"
