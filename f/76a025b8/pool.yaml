@@ -90,14 +90,6 @@ proxies:
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
   -
-    name: "ss 🏳[www.v2nodes.com] ss- #2"
-    type: ss
-    server: "93.177.115.9"
-    port: 19999
-    cipher: aes-256-gcm
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  -
     name: "ss 🇮🇹IT-202.50.253.99-0186"
     type: ss
     server: "202.50.253.99"
@@ -141,6 +133,14 @@ proxies:
     cipher: aes-256-gcm
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
+  -
+    name: "ss 🇮🇹IT-202.50.253.81-0202"
+    type: ss
+    server: "202.50.253.81"
+    port: 19999
+    cipher: aes-256-gcm
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
 proxy-groups:
   -
     name: PROXY
@@ -157,12 +157,12 @@ proxy-groups:
       - "ss 🇪🇸 西班牙 ESP #3"
       - "ss 丹麦+V2CROSS.COM"
       - "ss 🇪🇸 西班牙 ESP (2)"
-      - "ss 🏳[www.v2nodes.com] ss- #2"
       - "ss 🇮🇹IT-202.50.253.99-0186"
       - "ss 🇮🇹 意大利 ITA (5)"
       - "ss 🇪🇸 西班牙 ESP (3)"
       - "vmess 新西兰 V2CROSS.COM"
       - "ss 🇮🇹IT-202.50.253.119-0215"
+      - "ss 🇮🇹IT-202.50.253.81-0202"
   -
     name: AUTO
     type: url-test
@@ -181,12 +181,12 @@ proxy-groups:
       - "ss 🇪🇸 西班牙 ESP #3"
       - "ss 丹麦+V2CROSS.COM"
       - "ss 🇪🇸 西班牙 ESP (2)"
-      - "ss 🏳[www.v2nodes.com] ss- #2"
       - "ss 🇮🇹IT-202.50.253.99-0186"
       - "ss 🇮🇹 意大利 ITA (5)"
       - "ss 🇪🇸 西班牙 ESP (3)"
       - "vmess 新西兰 V2CROSS.COM"
       - "ss 🇮🇹IT-202.50.253.119-0215"
+      - "ss 🇮🇹IT-202.50.253.81-0202"
 rules:
   - "IP-CIDR,127.0.0.0/8,DIRECT,no-resolve"
   - "IP-CIDR,10.0.0.0/8,DIRECT,no-resolve"
