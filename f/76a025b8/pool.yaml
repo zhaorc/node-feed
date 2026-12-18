@@ -33,25 +33,17 @@ proxies:
     uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
     flow: xtls-rprx-vision
   -
-    name: "ss 新西兰+V2CROSS.COM"
-    type: ss
-    server: "202.50.253.36"
-    port: 19999
-    cipher: aes-256-gcm
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  -
-    name: "ss 🇪🇸 西班牙 ESP #2"
-    type: ss
-    server: "93.177.115.81"
-    port: 19999
-    cipher: aes-256-gcm
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  -
     name: "ss 🇮🇹IT-202.50.253.18-0183"
     type: ss
     server: "202.50.253.18"
+    port: 19999
+    cipher: aes-256-gcm
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  -
+    name: "ss 🇮🇹IT-202.50.253.99-0186"
+    type: ss
+    server: "202.50.253.99"
     port: 19999
     cipher: aes-256-gcm
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
@@ -73,9 +65,9 @@ proxies:
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
   -
-    name: "ss 🇮🇹IT-202.50.253.119-0215"
+    name: "ss 新西兰+V2CROSS.COM"
     type: ss
-    server: "202.50.253.119"
+    server: "202.50.253.36"
     port: 19999
     cipher: aes-256-gcm
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
@@ -89,10 +81,10 @@ proxies:
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
   -
-    name: "ss 🇮🇹IT-202.50.253.45-0187"
+    name: "ss 🇮🇹IT-202.50.253.63-0195"
     type: ss
-    server: "202.50.253.45"
-    port: 2999
+    server: "202.50.253.63"
+    port: 19999
     cipher: aes-256-gcm
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
@@ -101,6 +93,14 @@ proxies:
     type: ss
     server: "202.50.253.45"
     port: 19999
+    cipher: aes-256-gcm
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  -
+    name: "ss 🇮🇹IT-202.50.253.45-0187"
+    type: ss
+    server: "202.50.253.45"
+    port: 2999
     cipher: aes-256-gcm
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
@@ -128,10 +128,10 @@ proxies:
     uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
     flow: xtls-rprx-vision
   -
-    name: "ss 🇮🇹 意大利 ITA (11)"
+    name: "ss 🇮🇹IT-202.50.253.119-0215"
     type: ss
-    server: "202.50.253.36"
-    port: 2999
+    server: "202.50.253.119"
+    port: 19999
     cipher: aes-256-gcm
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
@@ -159,18 +159,18 @@ proxy-groups:
       - AUTO
       - "ss 🇮🇹 意大利 ITA (9)"
       - "vless 🇮🇹 意大利 ITA"
-      - "ss 新西兰+V2CROSS.COM"
-      - "ss 🇪🇸 西班牙 ESP #2"
       - "ss 🇮🇹IT-202.50.253.18-0183"
+      - "ss 🇮🇹IT-202.50.253.99-0186"
       - "ss 新西兰+V2CROSS.COM (5)"
       - "ss 🇮🇹IT-202.50.253.36-0177"
-      - "ss 🇮🇹IT-202.50.253.119-0215"
+      - "ss 新西兰+V2CROSS.COM"
       - "ss 🏳[www.v2nodes.com] ss- #2"
-      - "ss 🇮🇹IT-202.50.253.45-0187"
+      - "ss 🇮🇹IT-202.50.253.63-0195"
       - "ss 新西兰+V2CROSS.COM (2)"
+      - "ss 🇮🇹IT-202.50.253.45-0187"
       - "ss 意大利 @ripaojiedian"
       - "vless 🇪🇸 西班牙 ESP (6)"
-      - "ss 🇮🇹 意大利 ITA (11)"
+      - "ss 🇮🇹IT-202.50.253.119-0215"
       - "ss 🇮🇹 意大利 ITA (6)"
       - "ss 🇪🇸 西班牙 ESP"
   -
@@ -183,18 +183,18 @@ proxy-groups:
     proxies:
       - "ss 🇮🇹 意大利 ITA (9)"
       - "vless 🇮🇹 意大利 ITA"
-      - "ss 新西兰+V2CROSS.COM"
-      - "ss 🇪🇸 西班牙 ESP #2"
       - "ss 🇮🇹IT-202.50.253.18-0183"
+      - "ss 🇮🇹IT-202.50.253.99-0186"
       - "ss 新西兰+V2CROSS.COM (5)"
       - "ss 🇮🇹IT-202.50.253.36-0177"
-      - "ss 🇮🇹IT-202.50.253.119-0215"
+      - "ss 新西兰+V2CROSS.COM"
       - "ss 🏳[www.v2nodes.com] ss- #2"
-      - "ss 🇮🇹IT-202.50.253.45-0187"
+      - "ss 🇮🇹IT-202.50.253.63-0195"
       - "ss 新西兰+V2CROSS.COM (2)"
+      - "ss 🇮🇹IT-202.50.253.45-0187"
       - "ss 意大利 @ripaojiedian"
       - "vless 🇪🇸 西班牙 ESP (6)"
-      - "ss 🇮🇹 意大利 ITA (11)"
+      - "ss 🇮🇹IT-202.50.253.119-0215"
       - "ss 🇮🇹 意大利 ITA (6)"
       - "ss 🇪🇸 西班牙 ESP"
 rules:
