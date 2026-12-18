@@ -22,6 +22,18 @@ proxies:
     servername: xmfhlpy.com
     skip-cert-verify: false
   -
+    name: "vmess 乌克兰 V2CROSS.COM (14)"
+    type: vmess
+    server: "178.93.212.69"
+    port: 11371
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    udp: true
+    tls: true
+    servername: xmfhlpy.com
+    skip-cert-verify: false
+  -
     name: "vmess 🇨🇦 加拿大 CAN 3"
     type: vmess
     server: "178.93.212.195"
@@ -134,36 +146,29 @@ proxies:
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
   -
-    name: "ss 新西兰+V2CROSS.COM"
-    type: ss
-    server: "202.50.253.36"
-    port: 19999
-    cipher: aes-256-gcm
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    name: "vmess 乌克兰 V2CROSS.COM (10)"
+    type: vmess
+    server: "178.93.212.78"
+    port: 11371
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
     udp: true
-  -
-    name: "vless 🇺🇸 美国 USA (83)"
-    server: "76.9.109.79"
-    port: 52014
-    udp: true
-    skip-cert-verify: false
     tls: true
-    servername: cloudflare.com
-    reality-opts:
-      public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-      short-id: d4b7e8c1a9f2b3e5
-    client-fingerprint: random
-    type: vless
-    uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-    flow: xtls-rprx-vision
+    servername: xmfhlpy.com
+    skip-cert-verify: false
   -
-    name: "ss 🇪🇸 西班牙 ESP"
-    type: ss
-    server: "93.177.115.81"
-    port: 19999
-    cipher: aes-256-gcm
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    name: "vmess 乌克兰 V2CROSS.COM (13)"
+    type: vmess
+    server: "178.93.212.143"
+    port: 1270
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
     udp: true
+    tls: true
+    servername: xmfhlpy.com
+    skip-cert-verify: false
 proxy-groups:
   -
     name: PROXY
@@ -171,6 +176,7 @@ proxy-groups:
     proxies:
       - AUTO
       - "vmess 🇺🇸 美国 USA 3 (2)"
+      - "vmess 乌克兰 V2CROSS.COM (14)"
       - "vmess 🇨🇦 加拿大 CAN 3"
       - "ss 🇺🇸[www.v2nodes.com] ss-US-1625... #13"
       - "vmess 乌克兰 V2CROSS.COM (6)"
@@ -183,9 +189,8 @@ proxy-groups:
       - "ss 🇮🇹 意大利 ITA (10)"
       - "vmess 乌克兰 V2CROSS.COM (4)"
       - "ss 🇮🇹IT-202.50.253.45-0187"
-      - "ss 新西兰+V2CROSS.COM"
-      - "vless 🇺🇸 美国 USA (83)"
-      - "ss 🇪🇸 西班牙 ESP"
+      - "vmess 乌克兰 V2CROSS.COM (10)"
+      - "vmess 乌克兰 V2CROSS.COM (13)"
   -
     name: AUTO
     type: url-test
@@ -195,6 +200,7 @@ proxy-groups:
     lazy: false
     proxies:
       - "vmess 🇺🇸 美国 USA 3 (2)"
+      - "vmess 乌克兰 V2CROSS.COM (14)"
       - "vmess 🇨🇦 加拿大 CAN 3"
       - "ss 🇺🇸[www.v2nodes.com] ss-US-1625... #13"
       - "vmess 乌克兰 V2CROSS.COM (6)"
@@ -207,9 +213,8 @@ proxy-groups:
       - "ss 🇮🇹 意大利 ITA (10)"
       - "vmess 乌克兰 V2CROSS.COM (4)"
       - "ss 🇮🇹IT-202.50.253.45-0187"
-      - "ss 新西兰+V2CROSS.COM"
-      - "vless 🇺🇸 美国 USA (83)"
-      - "ss 🇪🇸 西班牙 ESP"
+      - "vmess 乌克兰 V2CROSS.COM (10)"
+      - "vmess 乌克兰 V2CROSS.COM (13)"
 rules:
   - "IP-CIDR,127.0.0.0/8,DIRECT,no-resolve"
   - "IP-CIDR,10.0.0.0/8,DIRECT,no-resolve"
