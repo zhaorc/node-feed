@@ -106,22 +106,6 @@ proxies:
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
   -
-    name: "ss 🇸🇪 瑞典 SWE #1 (2)"
-    type: ss
-    server: "151.247.88.27"
-    port: 19999
-    cipher: aes-256-gcm
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  -
-    name: "ss 🇩🇪[www.v2nodes.com] ss-DE-1626... #3"
-    type: ss
-    server: "82.153.62.108"
-    port: 19999
-    cipher: aes-256-gcm
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  -
     name: "ss 🇮🇹[www.v2nodes.com] ss-IT-1619... #5 (2)"
     type: ss
     server: "202.50.253.54"
@@ -130,9 +114,25 @@ proxies:
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
   -
-    name: "ss 🇬🇧 英国 GBR (6)"
+    name: "ss 🇪🇸 西班牙 ESP (3)"
     type: ss
-    server: "158.173.134.9"
+    server: "93.177.115.45"
+    port: 19999
+    cipher: aes-256-gcm
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  -
+    name: "ss 🇪🇸 西班牙 ESP #3"
+    type: ss
+    server: "93.177.115.45"
+    port: 19999
+    cipher: aes-256-gcm
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  -
+    name: "ss 🇮🇹 意大利 ITA (7)"
+    type: ss
+    server: "202.50.253.81"
     port: 19999
     cipher: aes-256-gcm
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
@@ -155,10 +155,10 @@ proxy-groups:
       - "ss 🇮🇹 意大利 ITA #3 (2)"
       - "ss 意大利2 @ripaojiedian"
       - "ss 🇮🇹IT-202.50.253.36-0177"
-      - "ss 🇸🇪 瑞典 SWE #1 (2)"
-      - "ss 🇩🇪[www.v2nodes.com] ss-DE-1626... #3"
       - "ss 🇮🇹[www.v2nodes.com] ss-IT-1619... #5 (2)"
-      - "ss 🇬🇧 英国 GBR (6)"
+      - "ss 🇪🇸 西班牙 ESP (3)"
+      - "ss 🇪🇸 西班牙 ESP #3"
+      - "ss 🇮🇹 意大利 ITA (7)"
   -
     name: AUTO
     type: url-test
@@ -179,10 +179,10 @@ proxy-groups:
       - "ss 🇮🇹 意大利 ITA #3 (2)"
       - "ss 意大利2 @ripaojiedian"
       - "ss 🇮🇹IT-202.50.253.36-0177"
-      - "ss 🇸🇪 瑞典 SWE #1 (2)"
-      - "ss 🇩🇪[www.v2nodes.com] ss-DE-1626... #3"
       - "ss 🇮🇹[www.v2nodes.com] ss-IT-1619... #5 (2)"
-      - "ss 🇬🇧 英国 GBR (6)"
+      - "ss 🇪🇸 西班牙 ESP (3)"
+      - "ss 🇪🇸 西班牙 ESP #3"
+      - "ss 🇮🇹 意大利 ITA (7)"
 rules:
   - "IP-CIDR,127.0.0.0/8,DIRECT,no-resolve"
   - "IP-CIDR,10.0.0.0/8,DIRECT,no-resolve"
