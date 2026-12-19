@@ -70,6 +70,14 @@ proxies:
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
   -
+    name: "ss 新西兰+V2CROSS.COM (7)"
+    type: ss
+    server: "202.50.253.18"
+    port: 19999
+    cipher: aes-256-gcm
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  -
     name: "ss 🇮🇹IT-202.50.253.72-0198"
     type: ss
     server: "202.50.253.72"
@@ -94,9 +102,9 @@ proxies:
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
   -
-    name: "ss 新西兰+V2CROSS.COM (7)"
+    name: "ss 🇪🇸 西班牙 ESP (3)"
     type: ss
-    server: "202.50.253.18"
+    server: "93.177.115.45"
     port: 19999
     cipher: aes-256-gcm
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
@@ -126,14 +134,6 @@ proxies:
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
   -
-    name: "ss 🇪🇸 西班牙 ESP (3)"
-    type: ss
-    server: "93.177.115.45"
-    port: 19999
-    cipher: aes-256-gcm
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  -
     name: "ss 🇮🇹IT-202.50.253.63-0195"
     type: ss
     server: "202.50.253.63"
@@ -154,14 +154,14 @@ proxy-groups:
       - "vmess 新西兰 V2CROSS.COM"
       - "ss 🏳[www.v2nodes.com] ss- #2"
       - "ss 🇮🇹 意大利 ITA #3 (2)"
+      - "ss 新西兰+V2CROSS.COM (7)"
       - "ss 🇮🇹IT-202.50.253.72-0198"
       - "ss 🇮🇹 意大利 ITA (5)"
       - "ss 🇮🇹 意大利 ITA (8)"
-      - "ss 新西兰+V2CROSS.COM (7)"
+      - "ss 🇪🇸 西班牙 ESP (3)"
       - "ss 🇪🇸 西班牙 ESP #3"
       - "ss 意大利2 @ripaojiedian"
       - "ss 🇮🇹IT-202.50.253.119-0215"
-      - "ss 🇪🇸 西班牙 ESP (3)"
       - "ss 🇮🇹IT-202.50.253.63-0195"
   -
     name: AUTO
@@ -178,14 +178,14 @@ proxy-groups:
       - "vmess 新西兰 V2CROSS.COM"
       - "ss 🏳[www.v2nodes.com] ss- #2"
       - "ss 🇮🇹 意大利 ITA #3 (2)"
+      - "ss 新西兰+V2CROSS.COM (7)"
       - "ss 🇮🇹IT-202.50.253.72-0198"
       - "ss 🇮🇹 意大利 ITA (5)"
       - "ss 🇮🇹 意大利 ITA (8)"
-      - "ss 新西兰+V2CROSS.COM (7)"
+      - "ss 🇪🇸 西班牙 ESP (3)"
       - "ss 🇪🇸 西班牙 ESP #3"
       - "ss 意大利2 @ripaojiedian"
       - "ss 🇮🇹IT-202.50.253.119-0215"
-      - "ss 🇪🇸 西班牙 ESP (3)"
       - "ss 🇮🇹IT-202.50.253.63-0195"
 rules:
   - "IP-CIDR,127.0.0.0/8,DIRECT,no-resolve"
