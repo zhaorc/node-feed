@@ -34,6 +34,14 @@ proxies:
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
   -
+    name: "ss 🇮🇹IT-202.50.253.119-0215"
+    type: ss
+    server: "202.50.253.119"
+    port: 19999
+    cipher: aes-256-gcm
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  -
     name: "vmess 🇮🇹 意大利 ITA 4"
     type: vmess
     server: "202.50.253.42"
@@ -46,9 +54,17 @@ proxies:
     servername: xmfhlpy.com
     skip-cert-verify: false
   -
-    name: "ss 🇮🇹 意大利 ITA (12)"
+    name: "ss 🇺🇸[www.v2nodes.com] ss-US-1626... #1"
     type: ss
-    server: "202.50.253.128"
+    server: "76.9.109.63"
+    port: 19999
+    cipher: aes-256-gcm
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  -
+    name: "ss 新西兰+V2CROSS.COM (4)"
+    type: ss
+    server: "202.50.253.81"
     port: 19999
     cipher: aes-256-gcm
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
@@ -70,9 +86,9 @@ proxies:
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
   -
-    name: "ss 🇺🇸[www.v2nodes.com] ss-US-1626... #1"
+    name: "ss 意大利2 @ripaojiedian"
     type: ss
-    server: "76.9.109.63"
+    server: "202.50.253.18"
     port: 19999
     cipher: aes-256-gcm
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
@@ -93,33 +109,9 @@ proxies:
     uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
     flow: xtls-rprx-vision
   -
-    name: "ss 🇸🇪 瑞典 SWE #1 (2)"
-    type: ss
-    server: "151.247.88.27"
-    port: 19999
-    cipher: aes-256-gcm
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  -
-    name: "ss 🇮🇹IT-202.50.253.119-0215"
-    type: ss
-    server: "202.50.253.119"
-    port: 19999
-    cipher: aes-256-gcm
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  -
     name: "ss 🇮🇹IT-202.50.253.36-0177"
     type: ss
     server: "202.50.253.36"
-    port: 19999
-    cipher: aes-256-gcm
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  -
-    name: "ss 新西兰+V2CROSS.COM (4)"
-    type: ss
-    server: "202.50.253.81"
     port: 19999
     cipher: aes-256-gcm
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
@@ -133,7 +125,15 @@ proxies:
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
   -
-    name: "ss 🇨🇦[www.v2nodes.com] ss-CA-1625..."
+    name: "ss 🇮🇹IT-202.50.253.63-0195"
+    type: ss
+    server: "202.50.253.63"
+    port: 19999
+    cipher: aes-256-gcm
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  -
+    name: "ss 🇨🇦 加拿大 CAN (2)"
     type: ss
     server: "178.93.212.72"
     port: 19999
@@ -141,10 +141,10 @@ proxies:
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
   -
-    name: "ss 🇮🇹IT-202.50.253.63-0195"
+    name: "ss 🇮🇹[www.v2nodes.com] ss-IT-1619... #5 (2)"
     type: ss
-    server: "202.50.253.63"
-    port: 19999
+    server: "202.50.253.54"
+    port: 2999
     cipher: aes-256-gcm
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
@@ -157,19 +157,19 @@ proxy-groups:
       - "ss 意大利 @ripaojiedian"
       - "ss 🇺🇸[www.v2nodes.com] ss-US-1626..."
       - "ss 🇮🇹 意大利 ITA #3 (2)"
+      - "ss 🇮🇹IT-202.50.253.119-0215"
       - "vmess 🇮🇹 意大利 ITA 4"
-      - "ss 🇮🇹 意大利 ITA (12)"
+      - "ss 🇺🇸[www.v2nodes.com] ss-US-1626... #1"
+      - "ss 新西兰+V2CROSS.COM (4)"
       - "ss 🇮🇹 意大利 ITA (9)"
       - "ss 🇮🇹 意大利 ITA #2"
-      - "ss 🇺🇸[www.v2nodes.com] ss-US-1626... #1"
+      - "ss 意大利2 @ripaojiedian"
       - "vless 🇪🇸 西班牙 ESP (6)"
-      - "ss 🇸🇪 瑞典 SWE #1 (2)"
-      - "ss 🇮🇹IT-202.50.253.119-0215"
       - "ss 🇮🇹IT-202.50.253.36-0177"
-      - "ss 新西兰+V2CROSS.COM (4)"
       - "ss 丹麦+V2CROSS.COM"
-      - "ss 🇨🇦[www.v2nodes.com] ss-CA-1625..."
       - "ss 🇮🇹IT-202.50.253.63-0195"
+      - "ss 🇨🇦 加拿大 CAN (2)"
+      - "ss 🇮🇹[www.v2nodes.com] ss-IT-1619... #5 (2)"
   -
     name: AUTO
     type: url-test
@@ -181,19 +181,19 @@ proxy-groups:
       - "ss 意大利 @ripaojiedian"
       - "ss 🇺🇸[www.v2nodes.com] ss-US-1626..."
       - "ss 🇮🇹 意大利 ITA #3 (2)"
+      - "ss 🇮🇹IT-202.50.253.119-0215"
       - "vmess 🇮🇹 意大利 ITA 4"
-      - "ss 🇮🇹 意大利 ITA (12)"
+      - "ss 🇺🇸[www.v2nodes.com] ss-US-1626... #1"
+      - "ss 新西兰+V2CROSS.COM (4)"
       - "ss 🇮🇹 意大利 ITA (9)"
       - "ss 🇮🇹 意大利 ITA #2"
-      - "ss 🇺🇸[www.v2nodes.com] ss-US-1626... #1"
+      - "ss 意大利2 @ripaojiedian"
       - "vless 🇪🇸 西班牙 ESP (6)"
-      - "ss 🇸🇪 瑞典 SWE #1 (2)"
-      - "ss 🇮🇹IT-202.50.253.119-0215"
       - "ss 🇮🇹IT-202.50.253.36-0177"
-      - "ss 新西兰+V2CROSS.COM (4)"
       - "ss 丹麦+V2CROSS.COM"
-      - "ss 🇨🇦[www.v2nodes.com] ss-CA-1625..."
       - "ss 🇮🇹IT-202.50.253.63-0195"
+      - "ss 🇨🇦 加拿大 CAN (2)"
+      - "ss 🇮🇹[www.v2nodes.com] ss-IT-1619... #5 (2)"
 rules:
   - "IP-CIDR,127.0.0.0/8,DIRECT,no-resolve"
   - "IP-CIDR,10.0.0.0/8,DIRECT,no-resolve"
