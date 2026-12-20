@@ -10,52 +10,13 @@ profile:
   store-selected: true
 proxies:
   -
-    name: "ss 新西兰+V2CROSS.COM (7)"
-    type: ss
-    server: "202.50.253.18"
-    port: 19999
-    cipher: aes-256-gcm
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  -
-    name: "ss 新西兰+V2CROSS.COM (5)"
+    name: "ss 🇮🇹IT-202.50.253.54-0196"
     type: ss
     server: "202.50.253.54"
     port: 19999
     cipher: aes-256-gcm
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
-  -
-    name: "ss 🇮🇹IT-202.50.253.36-0177"
-    type: ss
-    server: "202.50.253.36"
-    port: 19999
-    cipher: aes-256-gcm
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  -
-    name: "ss 🇮🇹IT-202.50.253.63-0195"
-    type: ss
-    server: "202.50.253.63"
-    port: 19999
-    cipher: aes-256-gcm
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  -
-    name: "vless 🇮🇹 意大利 ITA (3)"
-    server: "202.50.253.7"
-    port: 52014
-    udp: true
-    skip-cert-verify: false
-    tls: true
-    servername: cloudflare.com
-    reality-opts:
-      public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-      short-id: d4b7e8c1a9f2b3e5
-    client-fingerprint: random
-    type: vless
-    uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-    flow: xtls-rprx-vision
   -
     name: "ss 🇮🇹 意大利 ITA (12)"
     type: ss
@@ -65,34 +26,18 @@ proxies:
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
   -
+    name: "ss 🇮🇹 意大利 ITA (13)"
+    type: ss
+    server: "202.50.253.47"
+    port: 19999
+    cipher: aes-256-gcm
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  -
     name: "ss 🇮🇹 意大利 ITA (11)"
     type: ss
     server: "202.50.253.36"
     port: 2999
-    cipher: aes-256-gcm
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  -
-    name: "ss 🇮🇹IT_3 1.9MB/s"
-    type: ss
-    server: "202.50.253.36"
-    port: 2999
-    cipher: aes-256-gcm
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  -
-    name: "ss 🏳[www.v2nodes.com] ss- #2"
-    type: ss
-    server: "93.177.115.9"
-    port: 19999
-    cipher: aes-256-gcm
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  -
-    name: "ss 🇮🇹IT-202.50.253.54-0196"
-    type: ss
-    server: "202.50.253.54"
-    port: 19999
     cipher: aes-256-gcm
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
@@ -121,6 +66,14 @@ proxies:
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
   -
+    name: "ss 🇮🇹IT-202.50.253.63-0195"
+    type: ss
+    server: "202.50.253.63"
+    port: 19999
+    cipher: aes-256-gcm
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  -
     name: "ss 🇮🇹IT-202.50.253.81-0202"
     type: ss
     server: "202.50.253.81"
@@ -137,9 +90,56 @@ proxies:
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
   -
-    name: "ss 🇮🇹 意大利 ITA (13)"
+    name: "vless 🇮🇹 意大利 ITA (3)"
+    server: "202.50.253.7"
+    port: 52014
+    udp: true
+    skip-cert-verify: false
+    tls: true
+    servername: cloudflare.com
+    reality-opts:
+      public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+      short-id: d4b7e8c1a9f2b3e5
+    client-fingerprint: random
+    type: vless
+    uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+    flow: xtls-rprx-vision
+  -
+    name: "ss 🇮🇹IT-202.50.253.119-0215"
     type: ss
-    server: "202.50.253.47"
+    server: "202.50.253.119"
+    port: 19999
+    cipher: aes-256-gcm
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  -
+    name: "ss 🇩🇪 德国 DEU #8 (2)"
+    type: ss
+    server: "82.153.62.81"
+    port: 19999
+    cipher: aes-256-gcm
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  -
+    name: "ss 🇪🇸 西班牙 ESP #1"
+    type: ss
+    server: "93.177.115.18"
+    port: 19999
+    cipher: aes-256-gcm
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  -
+    name: "ss 🇮🇹IT-202.50.253.72-0198"
+    type: ss
+    server: "202.50.253.72"
+    port: 19999
+    cipher: aes-256-gcm
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  -
+    name: "ss 🇮🇹 意大利 ITA #3 (2)"
+    type: ss
+    server: "202.50.253.128"
     port: 19999
     cipher: aes-256-gcm
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
@@ -150,22 +150,22 @@ proxy-groups:
     type: select
     proxies:
       - AUTO
-      - "ss 新西兰+V2CROSS.COM (7)"
-      - "ss 新西兰+V2CROSS.COM (5)"
-      - "ss 🇮🇹IT-202.50.253.36-0177"
-      - "ss 🇮🇹IT-202.50.253.63-0195"
-      - "vless 🇮🇹 意大利 ITA (3)"
-      - "ss 🇮🇹 意大利 ITA (12)"
-      - "ss 🇮🇹 意大利 ITA (11)"
-      - "ss 🇮🇹IT_3 1.9MB/s"
-      - "ss 🏳[www.v2nodes.com] ss- #2"
       - "ss 🇮🇹IT-202.50.253.54-0196"
+      - "ss 🇮🇹 意大利 ITA (12)"
+      - "ss 🇮🇹 意大利 ITA (13)"
+      - "ss 🇮🇹 意大利 ITA (11)"
       - "ss 🇮🇹 意大利 ITA (7)"
       - "ss 🇪🇸 西班牙 ESP (3)"
       - "ss 🇮🇹 意大利 ITA (3)"
+      - "ss 🇮🇹IT-202.50.253.63-0195"
       - "ss 🇮🇹IT-202.50.253.81-0202"
       - "ss 🇮🇹 意大利 ITA (8)"
-      - "ss 🇮🇹 意大利 ITA (13)"
+      - "vless 🇮🇹 意大利 ITA (3)"
+      - "ss 🇮🇹IT-202.50.253.119-0215"
+      - "ss 🇩🇪 德国 DEU #8 (2)"
+      - "ss 🇪🇸 西班牙 ESP #1"
+      - "ss 🇮🇹IT-202.50.253.72-0198"
+      - "ss 🇮🇹 意大利 ITA #3 (2)"
   -
     name: AUTO
     type: url-test
@@ -174,22 +174,22 @@ proxy-groups:
     tolerance: 150
     lazy: false
     proxies:
-      - "ss 新西兰+V2CROSS.COM (7)"
-      - "ss 新西兰+V2CROSS.COM (5)"
-      - "ss 🇮🇹IT-202.50.253.36-0177"
-      - "ss 🇮🇹IT-202.50.253.63-0195"
-      - "vless 🇮🇹 意大利 ITA (3)"
-      - "ss 🇮🇹 意大利 ITA (12)"
-      - "ss 🇮🇹 意大利 ITA (11)"
-      - "ss 🇮🇹IT_3 1.9MB/s"
-      - "ss 🏳[www.v2nodes.com] ss- #2"
       - "ss 🇮🇹IT-202.50.253.54-0196"
+      - "ss 🇮🇹 意大利 ITA (12)"
+      - "ss 🇮🇹 意大利 ITA (13)"
+      - "ss 🇮🇹 意大利 ITA (11)"
       - "ss 🇮🇹 意大利 ITA (7)"
       - "ss 🇪🇸 西班牙 ESP (3)"
       - "ss 🇮🇹 意大利 ITA (3)"
+      - "ss 🇮🇹IT-202.50.253.63-0195"
       - "ss 🇮🇹IT-202.50.253.81-0202"
       - "ss 🇮🇹 意大利 ITA (8)"
-      - "ss 🇮🇹 意大利 ITA (13)"
+      - "vless 🇮🇹 意大利 ITA (3)"
+      - "ss 🇮🇹IT-202.50.253.119-0215"
+      - "ss 🇩🇪 德国 DEU #8 (2)"
+      - "ss 🇪🇸 西班牙 ESP #1"
+      - "ss 🇮🇹IT-202.50.253.72-0198"
+      - "ss 🇮🇹 意大利 ITA #3 (2)"
 rules:
   - "IP-CIDR,127.0.0.0/8,DIRECT,no-resolve"
   - "IP-CIDR,10.0.0.0/8,DIRECT,no-resolve"
