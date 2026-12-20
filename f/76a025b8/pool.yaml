@@ -18,9 +18,9 @@ proxies:
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
   -
-    name: "vmess 美国 联合航空通信网络(北部通用) (3)"
+    name: "vmess 美国 联合航空通信网络(北部通用) (2)"
     type: vmess
-    server: "76.9.109.60"
+    server: "76.9.109.78"
     port: 11371
     uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
     alterId: 0
@@ -30,9 +30,9 @@ proxies:
     servername: xmfhlpy.com
     skip-cert-verify: false
   -
-    name: "vmess 美国 联合航空通信网络(北部通用) (2)"
+    name: "vmess 美国 联合航空通信网络(北部通用) (3)"
     type: vmess
-    server: "76.9.109.78"
+    server: "76.9.109.60"
     port: 11371
     uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
     alterId: 0
@@ -163,8 +163,8 @@ proxy-groups:
     proxies:
       - AUTO
       - "ss 🇮🇹 意大利 ITA #4 (2)"
-      - "vmess 美国 联合航空通信网络(北部通用) (3)"
       - "vmess 美国 联合航空通信网络(北部通用) (2)"
+      - "vmess 美国 联合航空通信网络(北部通用) (3)"
       - "ss 🇮🇹IT-202.50.253.81-0202"
       - "ss 🇮🇹 意大利 ITA (2)"
       - "ss 🇮🇹 意大利 ITA #2 (3)"
@@ -187,8 +187,8 @@ proxy-groups:
     lazy: false
     proxies:
       - "ss 🇮🇹 意大利 ITA #4 (2)"
-      - "vmess 美国 联合航空通信网络(北部通用) (3)"
       - "vmess 美国 联合航空通信网络(北部通用) (2)"
+      - "vmess 美国 联合航空通信网络(北部通用) (3)"
       - "ss 🇮🇹IT-202.50.253.81-0202"
       - "ss 🇮🇹 意大利 ITA (2)"
       - "ss 🇮🇹 意大利 ITA #2 (3)"
