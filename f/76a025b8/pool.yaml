@@ -10,10 +10,10 @@ profile:
   store-selected: true
 proxies:
   -
-    name: "ss 🇮🇹 意大利 ITA #2"
+    name: "ss 🇮🇹IT-202.50.253.36-0177"
     type: ss
-    server: "202.50.253.18"
-    port: 2999
+    server: "202.50.253.36"
+    port: 19999
     cipher: aes-256-gcm
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
@@ -26,9 +26,9 @@ proxies:
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
   -
-    name: "ss 🇮🇹IT-202.50.253.36-0177"
+    name: "ss 🇮🇹[www.v2nodes.com] ss-IT-1619... #1"
     type: ss
-    server: "202.50.253.36"
+    server: "202.50.253.29"
     port: 19999
     cipher: aes-256-gcm
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
@@ -42,17 +42,37 @@ proxies:
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
   -
-    name: "ss 🇩🇪DE_4 2.5MB/s"
+    name: "ss 🇪🇸 西班牙 ESP #3"
     type: ss
-    server: "82.153.62.36"
+    server: "93.177.115.45"
     port: 19999
     cipher: aes-256-gcm
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
   -
+    name: "vmess 🇺🇸US_6 2.4MB/s"
+    type: vmess
+    server: "176.126.194.42"
+    port: 11371
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    udp: true
+    tls: true
+    servername: xmfhlpy.com
+    skip-cert-verify: false
+  -
     name: "ss 意大利 @ripaojiedian"
     type: ss
     server: "202.50.253.63"
+    port: 19999
+    cipher: aes-256-gcm
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  -
+    name: "ss 🇪🇸[www.v2nodes.com] ss-ES-1626..."
+    type: ss
+    server: "93.177.115.90"
     port: 19999
     cipher: aes-256-gcm
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
@@ -89,18 +109,6 @@ proxies:
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
   -
-    name: "vmess 🇺🇸US_6 2.4MB/s"
-    type: vmess
-    server: "176.126.194.42"
-    port: 11371
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    alterId: 0
-    cipher: auto
-    udp: true
-    tls: true
-    servername: xmfhlpy.com
-    skip-cert-verify: false
-  -
     name: "ss 🇮🇹 意大利 ITA (12)"
     type: ss
     server: "202.50.253.128"
@@ -109,33 +117,17 @@ proxies:
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
   -
-    name: "ss 🇪🇸 西班牙 ESP #3"
+    name: "ss 🇮🇹 意大利 ITA #2"
     type: ss
-    server: "93.177.115.45"
-    port: 19999
+    server: "202.50.253.18"
+    port: 2999
     cipher: aes-256-gcm
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
   -
-    name: "ss 🇪🇸[www.v2nodes.com] ss-ES-1626..."
+    name: "ss 🇮🇹 意大利 ITA (13)"
     type: ss
-    server: "93.177.115.90"
-    port: 19999
-    cipher: aes-256-gcm
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  -
-    name: "ss 🇮🇹[www.v2nodes.com] ss-IT-1619... #1"
-    type: ss
-    server: "202.50.253.29"
-    port: 19999
-    cipher: aes-256-gcm
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  -
-    name: "ss 🇪🇸 西班牙 ESP (3)"
-    type: ss
-    server: "93.177.115.45"
+    server: "202.50.253.47"
     port: 19999
     cipher: aes-256-gcm
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
@@ -148,28 +140,36 @@ proxies:
     cipher: aes-256-gcm
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
+  -
+    name: "ss 🇮🇹 意大利 ITA #3 (2)"
+    type: ss
+    server: "202.50.253.128"
+    port: 19999
+    cipher: aes-256-gcm
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
 proxy-groups:
   -
     name: PROXY
     type: select
     proxies:
       - AUTO
-      - "ss 🇮🇹 意大利 ITA #2"
-      - "ss 🇮🇹 意大利 ITA #2 (2)"
       - "ss 🇮🇹IT-202.50.253.36-0177"
+      - "ss 🇮🇹 意大利 ITA #2 (2)"
+      - "ss 🇮🇹[www.v2nodes.com] ss-IT-1619... #1"
       - "ss 🇮🇹IT-202.50.253.63-0195"
-      - "ss 🇩🇪DE_4 2.5MB/s"
+      - "ss 🇪🇸 西班牙 ESP #3"
+      - "vmess 🇺🇸US_6 2.4MB/s"
       - "ss 意大利 @ripaojiedian"
+      - "ss 🇪🇸[www.v2nodes.com] ss-ES-1626..."
       - "ss 🇮🇹 意大利 ITA (9)"
       - "vless 🇮🇹 意大利 ITA (3)"
       - "ss 🇪🇸ES_5 1.1MB/s"
-      - "vmess 🇺🇸US_6 2.4MB/s"
       - "ss 🇮🇹 意大利 ITA (12)"
-      - "ss 🇪🇸 西班牙 ESP #3"
-      - "ss 🇪🇸[www.v2nodes.com] ss-ES-1626..."
-      - "ss 🇮🇹[www.v2nodes.com] ss-IT-1619... #1"
-      - "ss 🇪🇸 西班牙 ESP (3)"
+      - "ss 🇮🇹 意大利 ITA #2"
+      - "ss 🇮🇹 意大利 ITA (13)"
       - "ss 🇮🇹 意大利 ITA #2 (3)"
+      - "ss 🇮🇹 意大利 ITA #3 (2)"
   -
     name: AUTO
     type: url-test
@@ -178,22 +178,22 @@ proxy-groups:
     tolerance: 150
     lazy: false
     proxies:
-      - "ss 🇮🇹 意大利 ITA #2"
-      - "ss 🇮🇹 意大利 ITA #2 (2)"
       - "ss 🇮🇹IT-202.50.253.36-0177"
+      - "ss 🇮🇹 意大利 ITA #2 (2)"
+      - "ss 🇮🇹[www.v2nodes.com] ss-IT-1619... #1"
       - "ss 🇮🇹IT-202.50.253.63-0195"
-      - "ss 🇩🇪DE_4 2.5MB/s"
+      - "ss 🇪🇸 西班牙 ESP #3"
+      - "vmess 🇺🇸US_6 2.4MB/s"
       - "ss 意大利 @ripaojiedian"
+      - "ss 🇪🇸[www.v2nodes.com] ss-ES-1626..."
       - "ss 🇮🇹 意大利 ITA (9)"
       - "vless 🇮🇹 意大利 ITA (3)"
       - "ss 🇪🇸ES_5 1.1MB/s"
-      - "vmess 🇺🇸US_6 2.4MB/s"
       - "ss 🇮🇹 意大利 ITA (12)"
-      - "ss 🇪🇸 西班牙 ESP #3"
-      - "ss 🇪🇸[www.v2nodes.com] ss-ES-1626..."
-      - "ss 🇮🇹[www.v2nodes.com] ss-IT-1619... #1"
-      - "ss 🇪🇸 西班牙 ESP (3)"
+      - "ss 🇮🇹 意大利 ITA #2"
+      - "ss 🇮🇹 意大利 ITA (13)"
       - "ss 🇮🇹 意大利 ITA #2 (3)"
+      - "ss 🇮🇹 意大利 ITA #3 (2)"
 rules:
   - "IP-CIDR,127.0.0.0/8,DIRECT,no-resolve"
   - "IP-CIDR,10.0.0.0/8,DIRECT,no-resolve"
