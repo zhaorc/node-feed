@@ -10,6 +10,14 @@ profile:
   store-selected: true
 proxies:
   -
+    name: "ss 🇮🇹 意大利 ITA (3)"
+    type: ss
+    server: "202.50.253.54"
+    port: 19999
+    cipher: aes-256-gcm
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  -
     name: "ss 🇮🇹IT-202.50.253.54-0196"
     type: ss
     server: "202.50.253.54"
@@ -18,9 +26,17 @@ proxies:
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
   -
-    name: "ss 🇮🇹 意大利 ITA (12)"
+    name: "ss 🇮🇹 意大利 ITA #3 (2)"
     type: ss
     server: "202.50.253.128"
+    port: 19999
+    cipher: aes-256-gcm
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  -
+    name: "ss 🇮🇹IT-202.50.253.81-0202"
+    type: ss
+    server: "202.50.253.81"
     port: 19999
     cipher: aes-256-gcm
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
@@ -34,33 +50,9 @@ proxies:
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
   -
-    name: "ss 🇮🇹 意大利 ITA (11)"
+    name: "ss 🇮🇹IT-202.50.253.72-0198"
     type: ss
-    server: "202.50.253.36"
-    port: 2999
-    cipher: aes-256-gcm
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  -
-    name: "ss 🇮🇹 意大利 ITA (7)"
-    type: ss
-    server: "202.50.253.81"
-    port: 19999
-    cipher: aes-256-gcm
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  -
-    name: "ss 🇪🇸 西班牙 ESP (3)"
-    type: ss
-    server: "93.177.115.45"
-    port: 19999
-    cipher: aes-256-gcm
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  -
-    name: "ss 🇮🇹 意大利 ITA (3)"
-    type: ss
-    server: "202.50.253.54"
+    server: "202.50.253.72"
     port: 19999
     cipher: aes-256-gcm
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
@@ -74,9 +66,17 @@ proxies:
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
   -
-    name: "ss 🇮🇹IT-202.50.253.81-0202"
+    name: "ss 🇪🇸 西班牙 ESP #1"
     type: ss
-    server: "202.50.253.81"
+    server: "93.177.115.18"
+    port: 19999
+    cipher: aes-256-gcm
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  -
+    name: "ss 🇮🇹 意大利 ITA (12)"
+    type: ss
+    server: "202.50.253.128"
     port: 19999
     cipher: aes-256-gcm
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
@@ -105,6 +105,22 @@ proxies:
     uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
     flow: xtls-rprx-vision
   -
+    name: "ss 🇪🇸 西班牙 ESP #3"
+    type: ss
+    server: "93.177.115.45"
+    port: 19999
+    cipher: aes-256-gcm
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  -
+    name: "ss 🇪🇸 西班牙 ESP (3)"
+    type: ss
+    server: "93.177.115.45"
+    port: 19999
+    cipher: aes-256-gcm
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  -
     name: "ss 🇮🇹IT-202.50.253.119-0215"
     type: ss
     server: "202.50.253.119"
@@ -121,25 +137,9 @@ proxies:
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
   -
-    name: "ss 🇪🇸 西班牙 ESP #1"
+    name: "ss 🇮🇹 意大利 ITA (7)"
     type: ss
-    server: "93.177.115.18"
-    port: 19999
-    cipher: aes-256-gcm
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  -
-    name: "ss 🇮🇹IT-202.50.253.72-0198"
-    type: ss
-    server: "202.50.253.72"
-    port: 19999
-    cipher: aes-256-gcm
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  -
-    name: "ss 🇮🇹 意大利 ITA #3 (2)"
-    type: ss
-    server: "202.50.253.128"
+    server: "202.50.253.81"
     port: 19999
     cipher: aes-256-gcm
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
@@ -150,22 +150,22 @@ proxy-groups:
     type: select
     proxies:
       - AUTO
-      - "ss 🇮🇹IT-202.50.253.54-0196"
-      - "ss 🇮🇹 意大利 ITA (12)"
-      - "ss 🇮🇹 意大利 ITA (13)"
-      - "ss 🇮🇹 意大利 ITA (11)"
-      - "ss 🇮🇹 意大利 ITA (7)"
-      - "ss 🇪🇸 西班牙 ESP (3)"
       - "ss 🇮🇹 意大利 ITA (3)"
-      - "ss 🇮🇹IT-202.50.253.63-0195"
+      - "ss 🇮🇹IT-202.50.253.54-0196"
+      - "ss 🇮🇹 意大利 ITA #3 (2)"
       - "ss 🇮🇹IT-202.50.253.81-0202"
+      - "ss 🇮🇹 意大利 ITA (13)"
+      - "ss 🇮🇹IT-202.50.253.72-0198"
+      - "ss 🇮🇹IT-202.50.253.63-0195"
+      - "ss 🇪🇸 西班牙 ESP #1"
+      - "ss 🇮🇹 意大利 ITA (12)"
       - "ss 🇮🇹 意大利 ITA (8)"
       - "vless 🇮🇹 意大利 ITA (3)"
+      - "ss 🇪🇸 西班牙 ESP #3"
+      - "ss 🇪🇸 西班牙 ESP (3)"
       - "ss 🇮🇹IT-202.50.253.119-0215"
       - "ss 🇩🇪 德国 DEU #8 (2)"
-      - "ss 🇪🇸 西班牙 ESP #1"
-      - "ss 🇮🇹IT-202.50.253.72-0198"
-      - "ss 🇮🇹 意大利 ITA #3 (2)"
+      - "ss 🇮🇹 意大利 ITA (7)"
   -
     name: AUTO
     type: url-test
@@ -174,22 +174,22 @@ proxy-groups:
     tolerance: 150
     lazy: false
     proxies:
-      - "ss 🇮🇹IT-202.50.253.54-0196"
-      - "ss 🇮🇹 意大利 ITA (12)"
-      - "ss 🇮🇹 意大利 ITA (13)"
-      - "ss 🇮🇹 意大利 ITA (11)"
-      - "ss 🇮🇹 意大利 ITA (7)"
-      - "ss 🇪🇸 西班牙 ESP (3)"
       - "ss 🇮🇹 意大利 ITA (3)"
-      - "ss 🇮🇹IT-202.50.253.63-0195"
+      - "ss 🇮🇹IT-202.50.253.54-0196"
+      - "ss 🇮🇹 意大利 ITA #3 (2)"
       - "ss 🇮🇹IT-202.50.253.81-0202"
+      - "ss 🇮🇹 意大利 ITA (13)"
+      - "ss 🇮🇹IT-202.50.253.72-0198"
+      - "ss 🇮🇹IT-202.50.253.63-0195"
+      - "ss 🇪🇸 西班牙 ESP #1"
+      - "ss 🇮🇹 意大利 ITA (12)"
       - "ss 🇮🇹 意大利 ITA (8)"
       - "vless 🇮🇹 意大利 ITA (3)"
+      - "ss 🇪🇸 西班牙 ESP #3"
+      - "ss 🇪🇸 西班牙 ESP (3)"
       - "ss 🇮🇹IT-202.50.253.119-0215"
       - "ss 🇩🇪 德国 DEU #8 (2)"
-      - "ss 🇪🇸 西班牙 ESP #1"
-      - "ss 🇮🇹IT-202.50.253.72-0198"
-      - "ss 🇮🇹 意大利 ITA #3 (2)"
+      - "ss 🇮🇹 意大利 ITA (7)"
 rules:
   - "IP-CIDR,127.0.0.0/8,DIRECT,no-resolve"
   - "IP-CIDR,10.0.0.0/8,DIRECT,no-resolve"
