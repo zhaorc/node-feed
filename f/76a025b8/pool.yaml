@@ -10,22 +10,6 @@ profile:
   store-selected: true
 proxies:
   -
-    name: "ss 🇮🇹 意大利 ITA #4 (2)"
-    type: ss
-    server: "202.50.253.101"
-    port: 19999
-    cipher: aes-256-gcm
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  -
-    name: "ss 🇮🇹 意大利 ITA #2 (3)"
-    type: ss
-    server: "202.50.253.9"
-    port: 2999
-    cipher: aes-256-gcm
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  -
     name: "ss 意大利 @ripaojiedian"
     type: ss
     server: "202.50.253.63"
@@ -46,22 +30,6 @@ proxies:
     servername: xmfhlpy.com
     skip-cert-verify: false
   -
-    name: "ss 🇪🇸 西班牙 ESP (3)"
-    type: ss
-    server: "93.177.115.45"
-    port: 19999
-    cipher: aes-256-gcm
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  -
-    name: "ss 🇮🇹 意大利 ITA (12)"
-    type: ss
-    server: "202.50.253.128"
-    port: 19999
-    cipher: aes-256-gcm
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  -
     name: "vless 🇮🇹 意大利 ITA (3)"
     server: "202.50.253.7"
     port: 52014
@@ -76,14 +44,6 @@ proxies:
     type: vless
     uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
     flow: xtls-rprx-vision
-  -
-    name: "ss 新西兰+V2CROSS.COM (2)"
-    type: ss
-    server: "202.50.253.45"
-    port: 19999
-    cipher: aes-256-gcm
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
   -
     name: "vmess 美国 联合航空通信网络(北部通用) (3)"
     type: vmess
@@ -105,10 +65,10 @@ proxies:
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
   -
-    name: "ss 🇮🇹 意大利 ITA (11)"
+    name: "ss 新西兰+V2CROSS.COM (2)"
     type: ss
-    server: "202.50.253.36"
-    port: 2999
+    server: "202.50.253.45"
+    port: 19999
     cipher: aes-256-gcm
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
@@ -121,6 +81,14 @@ proxies:
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
   -
+    name: "ss 🇪🇸 西班牙 ESP (3)"
+    type: ss
+    server: "93.177.115.45"
+    port: 19999
+    cipher: aes-256-gcm
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  -
     name: "ss 🇮🇹 意大利 ITA (6)"
     type: ss
     server: "202.50.253.45"
@@ -129,9 +97,9 @@ proxies:
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
   -
-    name: "ss 🇮🇹 意大利 ITA (2)"
+    name: "ss 🇮🇹 意大利 ITA #4 (2)"
     type: ss
-    server: "202.50.253.99"
+    server: "202.50.253.101"
     port: 19999
     cipher: aes-256-gcm
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
@@ -145,10 +113,46 @@ proxies:
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
   -
+    name: "ss 乌克兰+V2CROSS.COM (2)"
+    type: ss
+    server: "178.93.212.18"
+    port: 19999
+    cipher: aes-256-gcm
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  -
+    name: "vmess 乌克兰 V2CROSS.COM (41)"
+    type: vmess
+    server: "178.93.212.177"
+    port: 11371
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    udp: true
+    tls: true
+    servername: xmfhlpy.com
+    skip-cert-verify: false
+  -
     name: "ss 新西兰+V2CROSS.COM (7)"
     type: ss
     server: "202.50.253.18"
     port: 19999
+    cipher: aes-256-gcm
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  -
+    name: "ss 🇮🇹IT-202.50.253.81-0202"
+    type: ss
+    server: "202.50.253.81"
+    port: 19999
+    cipher: aes-256-gcm
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  -
+    name: "ss 🇮🇹 意大利 ITA #2 (3)"
+    type: ss
+    server: "202.50.253.9"
+    port: 2999
     cipher: aes-256-gcm
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
@@ -158,22 +162,22 @@ proxy-groups:
     type: select
     proxies:
       - AUTO
-      - "ss 🇮🇹 意大利 ITA #4 (2)"
-      - "ss 🇮🇹 意大利 ITA #2 (3)"
       - "ss 意大利 @ripaojiedian"
       - "vmess 美国 联合航空通信网络(北部通用) (2)"
-      - "ss 🇪🇸 西班牙 ESP (3)"
-      - "ss 🇮🇹 意大利 ITA (12)"
       - "vless 🇮🇹 意大利 ITA (3)"
-      - "ss 新西兰+V2CROSS.COM (2)"
       - "vmess 美国 联合航空通信网络(北部通用) (3)"
       - "ss 🇮🇹IT-202.50.253.63-0195"
-      - "ss 🇮🇹 意大利 ITA (11)"
+      - "ss 新西兰+V2CROSS.COM (2)"
       - "ss 🇮🇹 意大利 ITA #3"
+      - "ss 🇪🇸 西班牙 ESP (3)"
       - "ss 🇮🇹 意大利 ITA (6)"
-      - "ss 🇮🇹 意大利 ITA (2)"
+      - "ss 🇮🇹 意大利 ITA #4 (2)"
       - "ss 🇮🇹 意大利 ITA (8)"
+      - "ss 乌克兰+V2CROSS.COM (2)"
+      - "vmess 乌克兰 V2CROSS.COM (41)"
       - "ss 新西兰+V2CROSS.COM (7)"
+      - "ss 🇮🇹IT-202.50.253.81-0202"
+      - "ss 🇮🇹 意大利 ITA #2 (3)"
   -
     name: AUTO
     type: url-test
@@ -182,22 +186,22 @@ proxy-groups:
     tolerance: 150
     lazy: false
     proxies:
-      - "ss 🇮🇹 意大利 ITA #4 (2)"
-      - "ss 🇮🇹 意大利 ITA #2 (3)"
       - "ss 意大利 @ripaojiedian"
       - "vmess 美国 联合航空通信网络(北部通用) (2)"
-      - "ss 🇪🇸 西班牙 ESP (3)"
-      - "ss 🇮🇹 意大利 ITA (12)"
       - "vless 🇮🇹 意大利 ITA (3)"
-      - "ss 新西兰+V2CROSS.COM (2)"
       - "vmess 美国 联合航空通信网络(北部通用) (3)"
       - "ss 🇮🇹IT-202.50.253.63-0195"
-      - "ss 🇮🇹 意大利 ITA (11)"
+      - "ss 新西兰+V2CROSS.COM (2)"
       - "ss 🇮🇹 意大利 ITA #3"
+      - "ss 🇪🇸 西班牙 ESP (3)"
       - "ss 🇮🇹 意大利 ITA (6)"
-      - "ss 🇮🇹 意大利 ITA (2)"
+      - "ss 🇮🇹 意大利 ITA #4 (2)"
       - "ss 🇮🇹 意大利 ITA (8)"
+      - "ss 乌克兰+V2CROSS.COM (2)"
+      - "vmess 乌克兰 V2CROSS.COM (41)"
       - "ss 新西兰+V2CROSS.COM (7)"
+      - "ss 🇮🇹IT-202.50.253.81-0202"
+      - "ss 🇮🇹 意大利 ITA #2 (3)"
 rules:
   - "IP-CIDR,127.0.0.0/8,DIRECT,no-resolve"
   - "IP-CIDR,10.0.0.0/8,DIRECT,no-resolve"
