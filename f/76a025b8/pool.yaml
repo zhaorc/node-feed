@@ -22,16 +22,16 @@ proxies:
     down: "55 Mbps"
     sni: bing.com
   -
-    name: "hysteria 🇺🇸_US_美国_IPV4 (3)"
+    name: "hysteria 🇺🇸_US_美国_IPV4"
     type: hysteria
-    server: "38.6.222.132"
-    port: 11008
+    server: "137.175.82.42"
+    port: 20022
     auth-str: dongtaiwang.com
     alpn:
       - h3
     skip-cert-verify: true
-    up: "11 Mbps"
-    down: "55 Mbps"
+    up: "20 Mbps"
+    down: "20 Mbps"
     sni: bing.com
   -
     name: "vmess 🇮🇹 意大利 ITA 8"
@@ -46,17 +46,20 @@ proxies:
     servername: xmfhlpy.com
     skip-cert-verify: false
   -
-    name: "hysteria 🇺🇸_US_美国_IPV4"
-    type: hysteria
-    server: "137.175.82.42"
-    port: 20022
-    auth-str: dongtaiwang.com
-    alpn:
-      - h3
-    skip-cert-verify: true
-    up: "20 Mbps"
-    down: "20 Mbps"
-    sni: bing.com
+    name: "vless 🇨🇦 加拿大 CAN (8)"
+    server: "178.93.212.133"
+    port: 52014
+    udp: true
+    skip-cert-verify: false
+    tls: true
+    servername: cloudflare.com
+    reality-opts:
+      public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+      short-id: d4b7e8c1a9f2b3e5
+    client-fingerprint: random
+    type: vless
+    uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+    flow: xtls-rprx-vision
   -
     name: "vless 🇳🇱 荷兰 NLD (27)"
     server: 5d0319t.nl7.h1clayd.click
@@ -72,19 +75,17 @@ proxies:
     type: vless
     uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
   -
-    name: "vless 芬兰+V2CROSS.COM (5)"
-    server: "164.5.225.125"
-    port: 443
-    udp: true
-    skip-cert-verify: false
-    tls: true
-    servername: 55661dt.nl9.hopnode.icu
-    reality-opts:
-      public-key: 9e1s10bsHZ6Vj7yNyMOvwi0M-94A8REhBIOke_zJFRY
-      short-id: e1fe01eaac657173
-    client-fingerprint: firefox
-    type: vless
-    uuid: 1921f41b-3860-4a73-93c1-2d89e7b44b0b
+    name: "hysteria 🇺🇸_US_美国_IPV4 (2)"
+    type: hysteria
+    server: "137.175.82.41"
+    port: 20022
+    auth-str: dongtaiwang.com
+    alpn:
+      - h3
+    skip-cert-verify: true
+    up: "11 Mbps"
+    down: "55 Mbps"
+    sni: bing.com
 proxy-groups:
   -
     name: PROXY
@@ -92,11 +93,11 @@ proxy-groups:
     proxies:
       - AUTO
       - "hysteria 🇫🇷_FR_法国_IPV4"
-      - "hysteria 🇺🇸_US_美国_IPV4 (3)"
-      - "vmess 🇮🇹 意大利 ITA 8"
       - "hysteria 🇺🇸_US_美国_IPV4"
+      - "vmess 🇮🇹 意大利 ITA 8"
+      - "vless 🇨🇦 加拿大 CAN (8)"
       - "vless 🇳🇱 荷兰 NLD (27)"
-      - "vless 芬兰+V2CROSS.COM (5)"
+      - "hysteria 🇺🇸_US_美国_IPV4 (2)"
   -
     name: AUTO
     type: url-test
@@ -106,11 +107,11 @@ proxy-groups:
     lazy: false
     proxies:
       - "hysteria 🇫🇷_FR_法国_IPV4"
-      - "hysteria 🇺🇸_US_美国_IPV4 (3)"
-      - "vmess 🇮🇹 意大利 ITA 8"
       - "hysteria 🇺🇸_US_美国_IPV4"
+      - "vmess 🇮🇹 意大利 ITA 8"
+      - "vless 🇨🇦 加拿大 CAN (8)"
       - "vless 🇳🇱 荷兰 NLD (27)"
-      - "vless 芬兰+V2CROSS.COM (5)"
+      - "hysteria 🇺🇸_US_美国_IPV4 (2)"
 rules:
   - "IP-CIDR,127.0.0.0/8,DIRECT,no-resolve"
   - "IP-CIDR,10.0.0.0/8,DIRECT,no-resolve"
