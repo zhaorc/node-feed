@@ -49,6 +49,18 @@ proxies:
     uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
     flow: xtls-rprx-vision
   -
+    name: "vmess 🇮🇹 意大利 ITA 8"
+    type: vmess
+    server: "202.50.253.141"
+    port: 11371
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    udp: true
+    tls: true
+    servername: xmfhlpy.com
+    skip-cert-verify: false
+  -
     name: "hysteria 🇺🇸_US_美国_IPV4 (2)"
     type: hysteria
     server: "137.175.82.41"
@@ -72,18 +84,6 @@ proxies:
     up: "20 Mbps"
     down: "20 Mbps"
     sni: bing.com
-  -
-    name: "vmess 🇮🇹 意大利 ITA 8"
-    type: vmess
-    server: "202.50.253.141"
-    port: 11371
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    alterId: 0
-    cipher: auto
-    udp: true
-    tls: true
-    servername: xmfhlpy.com
-    skip-cert-verify: false
 proxy-groups:
   -
     name: PROXY
@@ -93,9 +93,9 @@ proxy-groups:
       - "hysteria 🇫🇷_FR_法国_IPV4"
       - "hysteria 🇺🇸_US_美国_IPV4 (3)"
       - "vless 🇨🇦 加拿大 CAN (8)"
+      - "vmess 🇮🇹 意大利 ITA 8"
       - "hysteria 🇺🇸_US_美国_IPV4 (2)"
       - "hysteria 🇺🇸_US_美国_IPV4"
-      - "vmess 🇮🇹 意大利 ITA 8"
   -
     name: AUTO
     type: url-test
@@ -107,9 +107,9 @@ proxy-groups:
       - "hysteria 🇫🇷_FR_法国_IPV4"
       - "hysteria 🇺🇸_US_美国_IPV4 (3)"
       - "vless 🇨🇦 加拿大 CAN (8)"
+      - "vmess 🇮🇹 意大利 ITA 8"
       - "hysteria 🇺🇸_US_美国_IPV4 (2)"
       - "hysteria 🇺🇸_US_美国_IPV4"
-      - "vmess 🇮🇹 意大利 ITA 8"
 rules:
   - "IP-CIDR,127.0.0.0/8,DIRECT,no-resolve"
   - "IP-CIDR,10.0.0.0/8,DIRECT,no-resolve"
