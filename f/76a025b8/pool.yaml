@@ -22,6 +22,18 @@ proxies:
     down: "55 Mbps"
     sni: bing.com
   -
+    name: "hysteria 🇺🇸_US_美国_IPV4 (4)"
+    type: hysteria
+    server: "38.6.222.131"
+    port: 11008
+    auth-str: dongtaiwang.com
+    alpn:
+      - h3
+    skip-cert-verify: true
+    up: "11 Mbps"
+    down: "55 Mbps"
+    sni: bing.com
+  -
     name: "vmess 🇮🇹 意大利 ITA 8"
     type: vmess
     server: "202.50.253.141"
@@ -34,10 +46,10 @@ proxies:
     servername: xmfhlpy.com
     skip-cert-verify: false
   -
-    name: "hysteria 🇺🇸_US_美国_IPV4 (4)"
+    name: "hysteria 🇺🇸_US_美国_IPV4 (2)"
     type: hysteria
-    server: "38.6.222.131"
-    port: 11008
+    server: "137.175.82.41"
+    port: 20022
     auth-str: dongtaiwang.com
     alpn:
       - h3
@@ -57,18 +69,6 @@ proxies:
     up: "20 Mbps"
     down: "20 Mbps"
     sni: bing.com
-  -
-    name: "hysteria 🇺🇸_US_美国_IPV4 (2)"
-    type: hysteria
-    server: "137.175.82.41"
-    port: 20022
-    auth-str: dongtaiwang.com
-    alpn:
-      - h3
-    skip-cert-verify: true
-    up: "11 Mbps"
-    down: "55 Mbps"
-    sni: bing.com
 proxy-groups:
   -
     name: PROXY
@@ -76,10 +76,10 @@ proxy-groups:
     proxies:
       - AUTO
       - "hysteria 🇫🇷_FR_法国_IPV4"
-      - "vmess 🇮🇹 意大利 ITA 8"
       - "hysteria 🇺🇸_US_美国_IPV4 (4)"
-      - "hysteria 🇺🇸_US_美国_IPV4"
+      - "vmess 🇮🇹 意大利 ITA 8"
       - "hysteria 🇺🇸_US_美国_IPV4 (2)"
+      - "hysteria 🇺🇸_US_美国_IPV4"
   -
     name: AUTO
     type: url-test
@@ -89,10 +89,10 @@ proxy-groups:
     lazy: false
     proxies:
       - "hysteria 🇫🇷_FR_法国_IPV4"
-      - "vmess 🇮🇹 意大利 ITA 8"
       - "hysteria 🇺🇸_US_美国_IPV4 (4)"
-      - "hysteria 🇺🇸_US_美国_IPV4"
+      - "vmess 🇮🇹 意大利 ITA 8"
       - "hysteria 🇺🇸_US_美国_IPV4 (2)"
+      - "hysteria 🇺🇸_US_美国_IPV4"
 rules:
   - "IP-CIDR,127.0.0.0/8,DIRECT,no-resolve"
   - "IP-CIDR,10.0.0.0/8,DIRECT,no-resolve"
