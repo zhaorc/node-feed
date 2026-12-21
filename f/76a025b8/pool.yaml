@@ -10,50 +10,6 @@ profile:
   store-selected: true
 proxies:
   -
-    name: "ss 🇮🇹 意大利 ITA (7)"
-    type: ss
-    server: "202.50.253.81"
-    port: 19999
-    cipher: aes-256-gcm
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  -
-    name: "ss 🇮🇹IT-202.50.253.81-0202"
-    type: ss
-    server: "202.50.253.81"
-    port: 19999
-    cipher: aes-256-gcm
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  -
-    name: "ss 🇮🇹IT-202.50.253.99-0186"
-    type: ss
-    server: "202.50.253.99"
-    port: 19999
-    cipher: aes-256-gcm
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  -
-    name: "ss 新西兰+V2CROSS.COM (4)"
-    type: ss
-    server: "202.50.253.81"
-    port: 19999
-    cipher: aes-256-gcm
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  -
-    name: "hysteria 🇫🇷_FR_法国_IPV4"
-    type: hysteria
-    server: "62.210.124.132"
-    port: 24667
-    auth-str: dongtaiwang.com
-    alpn:
-      - h3
-    skip-cert-verify: true
-    up: "11 Mbps"
-    down: "55 Mbps"
-    sni: bing.com
-  -
     name: "hysteria 🇺🇸_US_美国_IPV4 (4)"
     type: hysteria
     server: "38.6.222.131"
@@ -78,6 +34,18 @@ proxies:
     down: "55 Mbps"
     sni: bing.com
   -
+    name: "hysteria 🇫🇷_FR_法国_IPV4"
+    type: hysteria
+    server: "62.210.124.132"
+    port: 24667
+    auth-str: dongtaiwang.com
+    alpn:
+      - h3
+    skip-cert-verify: true
+    up: "11 Mbps"
+    down: "55 Mbps"
+    sni: bing.com
+  -
     name: "ss 🇮🇹 意大利 ITA (2)"
     type: ss
     server: "202.50.253.99"
@@ -86,47 +54,39 @@ proxies:
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
   -
-    name: "vless 🇱🇹 立陶宛 LTU (7)"
-    server: "45.88.183.55"
+    name: "vless 以色列+V2CROSS.COM (5)"
+    server: 5d0319t.nl7.h1clayd.click
     port: 443
     udp: true
     skip-cert-verify: false
     tls: true
-    servername: bdc5a0t.lt3.h1clayd.click
+    servername: 5d0319t.nl7.h1clayd.click
     reality-opts:
-      public-key: I-cI3okOx4SiWx96IJOm9T0EZV-MX_7NwZ4DeKS1WDo
-      short-id: 0b7a02ad3ef5b4e3
-    client-fingerprint: firefox
+      public-key: l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs
+      short-id: 361d0dd59c70516f
+    client-fingerprint: chrome
     type: vless
-    uuid: 891f0db1-7a8c-40b5-9c47-39f540e12c64
+    uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
   -
-    name: "hysteria 🇺🇸_US_美国_IPV4 (2)"
-    type: hysteria
-    server: "137.175.82.41"
-    port: 20022
-    auth-str: dongtaiwang.com
-    alpn:
-      - h3
-    skip-cert-verify: true
-    up: "11 Mbps"
-    down: "55 Mbps"
-    sni: bing.com
+    name: "ss 🇮🇹IT-202.50.253.99-0186"
+    type: ss
+    server: "202.50.253.99"
+    port: 19999
+    cipher: aes-256-gcm
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
 proxy-groups:
   -
     name: PROXY
     type: select
     proxies:
       - AUTO
-      - "ss 🇮🇹 意大利 ITA (7)"
-      - "ss 🇮🇹IT-202.50.253.81-0202"
-      - "ss 🇮🇹IT-202.50.253.99-0186"
-      - "ss 新西兰+V2CROSS.COM (4)"
-      - "hysteria 🇫🇷_FR_法国_IPV4"
       - "hysteria 🇺🇸_US_美国_IPV4 (4)"
       - "hysteria 🇺🇸_US_美国_IPV4 (3)"
+      - "hysteria 🇫🇷_FR_法国_IPV4"
       - "ss 🇮🇹 意大利 ITA (2)"
-      - "vless 🇱🇹 立陶宛 LTU (7)"
-      - "hysteria 🇺🇸_US_美国_IPV4 (2)"
+      - "vless 以色列+V2CROSS.COM (5)"
+      - "ss 🇮🇹IT-202.50.253.99-0186"
   -
     name: AUTO
     type: url-test
@@ -135,16 +95,12 @@ proxy-groups:
     tolerance: 150
     lazy: false
     proxies:
-      - "ss 🇮🇹 意大利 ITA (7)"
-      - "ss 🇮🇹IT-202.50.253.81-0202"
-      - "ss 🇮🇹IT-202.50.253.99-0186"
-      - "ss 新西兰+V2CROSS.COM (4)"
-      - "hysteria 🇫🇷_FR_法国_IPV4"
       - "hysteria 🇺🇸_US_美国_IPV4 (4)"
       - "hysteria 🇺🇸_US_美国_IPV4 (3)"
+      - "hysteria 🇫🇷_FR_法国_IPV4"
       - "ss 🇮🇹 意大利 ITA (2)"
-      - "vless 🇱🇹 立陶宛 LTU (7)"
-      - "hysteria 🇺🇸_US_美国_IPV4 (2)"
+      - "vless 以色列+V2CROSS.COM (5)"
+      - "ss 🇮🇹IT-202.50.253.99-0186"
 rules:
   - "IP-CIDR,127.0.0.0/8,DIRECT,no-resolve"
   - "IP-CIDR,10.0.0.0/8,DIRECT,no-resolve"
