@@ -22,6 +22,30 @@ proxies:
     servername: xmfhlpy.com
     skip-cert-verify: false
   -
+    name: "vmess 🇮🇹 意大利 ITA 8"
+    type: vmess
+    server: "202.50.253.141"
+    port: 11371
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    udp: true
+    tls: true
+    servername: xmfhlpy.com
+    skip-cert-verify: false
+  -
+    name: "vmess 🇺🇸 美国 USA 9 (5)"
+    type: vmess
+    server: "76.9.109.8"
+    port: 1270
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    udp: true
+    tls: true
+    servername: xmfhlpy.com
+    skip-cert-verify: false
+  -
     name: "hysteria 🇫🇷_FR_法国_IPV4"
     type: hysteria
     server: "62.210.124.132"
@@ -33,6 +57,45 @@ proxies:
     up: "11 Mbps"
     down: "55 Mbps"
     sni: bing.com
+  -
+    name: "vmess 🇮🇹 意大利 ITA 6 (2)"
+    type: vmess
+    server: "202.50.253.141"
+    port: 11371
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    udp: true
+    tls: true
+    servername: xmfhlpy.com
+    skip-cert-verify: false
+  -
+    name: "vmess 🇺🇸 美国 USA 12 (7)"
+    type: vmess
+    server: "76.9.109.51"
+    port: 11371
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    udp: true
+    tls: true
+    servername: xmfhlpy.com
+    skip-cert-verify: false
+  -
+    name: "vless 🇮🇹 意大利 ITA (7)"
+    server: "202.50.253.52"
+    port: 52014
+    udp: true
+    skip-cert-verify: false
+    tls: true
+    servername: cloudflare.com
+    reality-opts:
+      public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+      short-id: d4b7e8c1a9f2b3e5
+    client-fingerprint: random
+    type: vless
+    uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+    flow: xtls-rprx-vision
   -
     name: "ss 🇨🇦 加拿大 CAN #2 (2)"
     type: ss
@@ -50,17 +113,13 @@ proxies:
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
   -
-    name: "vmess 🇮🇹 意大利 ITA 8"
-    type: vmess
-    server: "202.50.253.141"
-    port: 11371
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    alterId: 0
-    cipher: auto
+    name: "ss 🇬🇧 英国 GBR (8)"
+    type: ss
+    server: "185.122.130.18"
+    port: 19999
+    cipher: aes-256-gcm
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
-    tls: true
-    servername: xmfhlpy.com
-    skip-cert-verify: false
   -
     name: "ss 🇮🇹 意大利 ITA (18)"
     type: ss
@@ -85,21 +144,9 @@ proxies:
     uuid: 3be8be9d-5afc-481b-966f-ab683914ce59
     flow: xtls-rprx-vision
   -
-    name: "vmess 🇮🇹 意大利 ITA 6 (2)"
-    type: vmess
-    server: "202.50.253.141"
-    port: 11371
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    alterId: 0
-    cipher: auto
-    udp: true
-    tls: true
-    servername: xmfhlpy.com
-    skip-cert-verify: false
-  -
-    name: "ss 🇬🇧 英国 GBR (8)"
+    name: "ss 🇲🇽 墨西哥 MEX (2)"
     type: ss
-    server: "185.122.130.18"
+    server: "151.242.20.9"
     port: 19999
     cipher: aes-256-gcm
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
@@ -117,6 +164,18 @@ proxies:
     servername: xmfhlpy.com
     skip-cert-verify: false
   -
+    name: "hysteria 🇺🇸_US_美国_IPV4 (2)"
+    type: hysteria
+    server: "137.175.82.41"
+    port: 20022
+    auth-str: dongtaiwang.com
+    alpn:
+      - h3
+    skip-cert-verify: true
+    up: "11 Mbps"
+    down: "55 Mbps"
+    sni: bing.com
+  -
     name: "vless 以色列+V2CROSS.COM (10)"
     server: 5d0319t.nl7.h1clayd.click
     port: 443
@@ -130,54 +189,6 @@ proxies:
     client-fingerprint: chrome
     type: vless
     uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
-  -
-    name: "ss 🇲🇽 墨西哥 MEX #1"
-    type: ss
-    server: "151.242.20.27"
-    port: 19999
-    cipher: aes-256-gcm
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  -
-    name: "hysteria 🇺🇸_US_美国_IPV4 (2)"
-    type: hysteria
-    server: "137.175.82.41"
-    port: 20022
-    auth-str: dongtaiwang.com
-    alpn:
-      - h3
-    skip-cert-verify: true
-    up: "11 Mbps"
-    down: "55 Mbps"
-    sni: bing.com
-  -
-    name: "ss 🇲🇽 墨西哥 MEX (2)"
-    type: ss
-    server: "151.242.20.9"
-    port: 19999
-    cipher: aes-256-gcm
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  -
-    name: "ss 🇬🇧 英国 GBR #5 (2)"
-    type: ss
-    server: "185.122.130.27"
-    port: 19999
-    cipher: aes-256-gcm
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  -
-    name: "hysteria 🇺🇸_US_美国_IPV4 (4)"
-    type: hysteria
-    server: "38.6.222.131"
-    port: 11008
-    auth-str: dongtaiwang.com
-    alpn:
-      - h3
-    skip-cert-verify: true
-    up: "11 Mbps"
-    down: "55 Mbps"
-    sni: bing.com
 proxy-groups:
   -
     name: PROXY
@@ -185,21 +196,21 @@ proxy-groups:
     proxies:
       - AUTO
       - "vmess 🇬🇧 英国 GBR 2 (3)"
+      - "vmess 🇮🇹 意大利 ITA 8"
+      - "vmess 🇺🇸 美国 USA 9 (5)"
       - "hysteria 🇫🇷_FR_法国_IPV4"
+      - "vmess 🇮🇹 意大利 ITA 6 (2)"
+      - "vmess 🇺🇸 美国 USA 12 (7)"
+      - "vless 🇮🇹 意大利 ITA (7)"
       - "ss 🇨🇦 加拿大 CAN #2 (2)"
       - "ss 🇨🇦 加拿大 CAN #1 (3)"
-      - "vmess 🇮🇹 意大利 ITA 8"
+      - "ss 🇬🇧 英国 GBR (8)"
       - "ss 🇮🇹 意大利 ITA (18)"
       - "vless 🇸🇪 瑞典 SWE (17)"
-      - "vmess 🇮🇹 意大利 ITA 6 (2)"
-      - "ss 🇬🇧 英国 GBR (8)"
-      - "vmess 🇮🇹 意大利 ITA 2 (4)"
-      - "vless 以色列+V2CROSS.COM (10)"
-      - "ss 🇲🇽 墨西哥 MEX #1"
-      - "hysteria 🇺🇸_US_美国_IPV4 (2)"
       - "ss 🇲🇽 墨西哥 MEX (2)"
-      - "ss 🇬🇧 英国 GBR #5 (2)"
-      - "hysteria 🇺🇸_US_美国_IPV4 (4)"
+      - "vmess 🇮🇹 意大利 ITA 2 (4)"
+      - "hysteria 🇺🇸_US_美国_IPV4 (2)"
+      - "vless 以色列+V2CROSS.COM (10)"
   -
     name: AUTO
     type: url-test
@@ -209,21 +220,21 @@ proxy-groups:
     lazy: false
     proxies:
       - "vmess 🇬🇧 英国 GBR 2 (3)"
+      - "vmess 🇮🇹 意大利 ITA 8"
+      - "vmess 🇺🇸 美国 USA 9 (5)"
       - "hysteria 🇫🇷_FR_法国_IPV4"
+      - "vmess 🇮🇹 意大利 ITA 6 (2)"
+      - "vmess 🇺🇸 美国 USA 12 (7)"
+      - "vless 🇮🇹 意大利 ITA (7)"
       - "ss 🇨🇦 加拿大 CAN #2 (2)"
       - "ss 🇨🇦 加拿大 CAN #1 (3)"
-      - "vmess 🇮🇹 意大利 ITA 8"
+      - "ss 🇬🇧 英国 GBR (8)"
       - "ss 🇮🇹 意大利 ITA (18)"
       - "vless 🇸🇪 瑞典 SWE (17)"
-      - "vmess 🇮🇹 意大利 ITA 6 (2)"
-      - "ss 🇬🇧 英国 GBR (8)"
-      - "vmess 🇮🇹 意大利 ITA 2 (4)"
-      - "vless 以色列+V2CROSS.COM (10)"
-      - "ss 🇲🇽 墨西哥 MEX #1"
-      - "hysteria 🇺🇸_US_美国_IPV4 (2)"
       - "ss 🇲🇽 墨西哥 MEX (2)"
-      - "ss 🇬🇧 英国 GBR #5 (2)"
-      - "hysteria 🇺🇸_US_美国_IPV4 (4)"
+      - "vmess 🇮🇹 意大利 ITA 2 (4)"
+      - "hysteria 🇺🇸_US_美国_IPV4 (2)"
+      - "vless 以色列+V2CROSS.COM (10)"
 rules:
   - "IP-CIDR,127.0.0.0/8,DIRECT,no-resolve"
   - "IP-CIDR,10.0.0.0/8,DIRECT,no-resolve"
