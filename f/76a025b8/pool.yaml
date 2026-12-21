@@ -10,18 +10,6 @@ profile:
   store-selected: true
 proxies:
   -
-    name: "vmess 🇮🇹 意大利 ITA 8"
-    type: vmess
-    server: "202.50.253.141"
-    port: 11371
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    alterId: 0
-    cipher: auto
-    udp: true
-    tls: true
-    servername: xmfhlpy.com
-    skip-cert-verify: false
-  -
     name: "hysteria 🇫🇷_FR_法国_IPV4"
     type: hysteria
     server: "62.210.124.132"
@@ -33,6 +21,18 @@ proxies:
     up: "11 Mbps"
     down: "55 Mbps"
     sni: bing.com
+  -
+    name: "vmess 🇮🇹 意大利 ITA 8"
+    type: vmess
+    server: "202.50.253.141"
+    port: 11371
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    udp: true
+    tls: true
+    servername: xmfhlpy.com
+    skip-cert-verify: false
   -
     name: "vless 🇨🇦 加拿大 CAN (8)"
     server: "178.93.212.133"
@@ -69,8 +69,8 @@ proxy-groups:
     type: select
     proxies:
       - AUTO
-      - "vmess 🇮🇹 意大利 ITA 8"
       - "hysteria 🇫🇷_FR_法国_IPV4"
+      - "vmess 🇮🇹 意大利 ITA 8"
       - "vless 🇨🇦 加拿大 CAN (8)"
       - "vless 🇨🇦 加拿大 CAN (7)"
   -
@@ -81,8 +81,8 @@ proxy-groups:
     tolerance: 150
     lazy: false
     proxies:
-      - "vmess 🇮🇹 意大利 ITA 8"
       - "hysteria 🇫🇷_FR_法国_IPV4"
+      - "vmess 🇮🇹 意大利 ITA 8"
       - "vless 🇨🇦 加拿大 CAN (8)"
       - "vless 🇨🇦 加拿大 CAN (7)"
 rules:
