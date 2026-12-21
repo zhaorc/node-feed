@@ -61,6 +61,20 @@ proxies:
     down: "55 Mbps"
     sni: bing.com
   -
+    name: "vless 以色列+V2CROSS.COM (10)"
+    server: 5d0319t.nl7.h1clayd.click
+    port: 443
+    udp: true
+    skip-cert-verify: false
+    tls: true
+    servername: 5d0319t.nl7.h1clayd.click
+    reality-opts:
+      public-key: l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs
+      short-id: 361d0dd59c70516f
+    client-fingerprint: chrome
+    type: vless
+    uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+  -
     name: "hysteria 🇺🇸_US_美国_IPV4 (2)"
     type: hysteria
     server: "137.175.82.41"
@@ -84,6 +98,30 @@ proxies:
     up: "20 Mbps"
     down: "20 Mbps"
     sni: bing.com
+  -
+    name: "vless 🇳🇱 荷兰 NLD (27)"
+    server: 5d0319t.nl7.h1clayd.click
+    port: 443
+    udp: true
+    skip-cert-verify: false
+    tls: true
+    servername: 5d0319t.nl7.h1clayd.click
+    reality-opts:
+      public-key: l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs
+      short-id: 361d0dd59c70516f
+    client-fingerprint: chrome
+    type: vless
+    uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+  -
+    name: "hysteria2 美国+V2CROSS.COM"
+    type: hysteria2
+    server: "129.153.220.80"
+    port: 443
+    password: a1af96a453698e684a4837a5112cb1b2
+    skip-cert-verify: true
+    alpn:
+      - h3
+    sni: www.bing.com
 proxy-groups:
   -
     name: PROXY
@@ -94,8 +132,11 @@ proxy-groups:
       - "vless 🇨🇦 加拿大 CAN (8)"
       - "vmess 🇮🇹 意大利 ITA 8"
       - "hysteria 🇺🇸_US_美国_IPV4 (3)"
+      - "vless 以色列+V2CROSS.COM (10)"
       - "hysteria 🇺🇸_US_美国_IPV4 (2)"
       - "hysteria 🇺🇸_US_美国_IPV4"
+      - "vless 🇳🇱 荷兰 NLD (27)"
+      - "hysteria2 美国+V2CROSS.COM"
   -
     name: AUTO
     type: url-test
@@ -108,8 +149,11 @@ proxy-groups:
       - "vless 🇨🇦 加拿大 CAN (8)"
       - "vmess 🇮🇹 意大利 ITA 8"
       - "hysteria 🇺🇸_US_美国_IPV4 (3)"
+      - "vless 以色列+V2CROSS.COM (10)"
       - "hysteria 🇺🇸_US_美国_IPV4 (2)"
       - "hysteria 🇺🇸_US_美国_IPV4"
+      - "vless 🇳🇱 荷兰 NLD (27)"
+      - "hysteria2 美国+V2CROSS.COM"
 rules:
   - "IP-CIDR,127.0.0.0/8,DIRECT,no-resolve"
   - "IP-CIDR,10.0.0.0/8,DIRECT,no-resolve"
