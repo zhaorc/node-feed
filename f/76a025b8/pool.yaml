@@ -32,6 +32,18 @@ proxies:
     type: trojan
     password: 5a7a23b9-0699-4bd6-b558-cc57fe3f8ed4
   -
+    name: "hysteria 🇺🇸_US_美国_IPV4 (3)"
+    type: hysteria
+    server: "38.6.222.132"
+    port: 11008
+    auth-str: dongtaiwang.com
+    alpn:
+      - h3
+    skip-cert-verify: true
+    up: "11 Mbps"
+    down: "55 Mbps"
+    sni: bing.com
+  -
     name: "vmess 🇮🇹 意大利 ITA 8"
     type: vmess
     server: "202.50.253.141"
@@ -70,18 +82,6 @@ proxies:
     type: vless
     uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
     flow: xtls-rprx-vision
-  -
-    name: "hysteria 🇺🇸_US_美国_IPV4"
-    type: hysteria
-    server: "137.175.82.42"
-    port: 20022
-    auth-str: dongtaiwang.com
-    alpn:
-      - h3
-    skip-cert-verify: true
-    up: "20 Mbps"
-    down: "20 Mbps"
-    sni: bing.com
 proxy-groups:
   -
     name: PROXY
@@ -90,10 +90,10 @@ proxy-groups:
       - AUTO
       - "hysteria 🇫🇷_FR_法国_IPV4"
       - "trojan 香港1 @ripaojiedian"
+      - "hysteria 🇺🇸_US_美国_IPV4 (3)"
       - "vmess 🇮🇹 意大利 ITA 8"
       - "hysteria 🇺🇸_US_美国_IPV4 (2)"
       - "vless 🇨🇦 加拿大 CAN (7)"
-      - "hysteria 🇺🇸_US_美国_IPV4"
   -
     name: AUTO
     type: url-test
@@ -104,10 +104,10 @@ proxy-groups:
     proxies:
       - "hysteria 🇫🇷_FR_法国_IPV4"
       - "trojan 香港1 @ripaojiedian"
+      - "hysteria 🇺🇸_US_美国_IPV4 (3)"
       - "vmess 🇮🇹 意大利 ITA 8"
       - "hysteria 🇺🇸_US_美国_IPV4 (2)"
       - "vless 🇨🇦 加拿大 CAN (7)"
-      - "hysteria 🇺🇸_US_美国_IPV4"
 rules:
   - "IP-CIDR,127.0.0.0/8,DIRECT,no-resolve"
   - "IP-CIDR,10.0.0.0/8,DIRECT,no-resolve"
