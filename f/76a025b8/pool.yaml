@@ -10,18 +10,6 @@ profile:
   store-selected: true
 proxies:
   -
-    name: "vmess 🇮🇹 意大利 ITA 8"
-    type: vmess
-    server: "202.50.253.141"
-    port: 11371
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    alterId: 0
-    cipher: auto
-    udp: true
-    tls: true
-    servername: xmfhlpy.com
-    skip-cert-verify: false
-  -
     name: "hysteria 🇫🇷_FR_法国_IPV4"
     type: hysteria
     server: "62.210.124.132"
@@ -33,6 +21,18 @@ proxies:
     up: "11 Mbps"
     down: "55 Mbps"
     sni: bing.com
+  -
+    name: "vmess 🇮🇹 意大利 ITA 8"
+    type: vmess
+    server: "202.50.253.141"
+    port: 11371
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    udp: true
+    tls: true
+    servername: xmfhlpy.com
+    skip-cert-verify: false
   -
     name: "hysteria 🇺🇸_US_美国_IPV4 (3)"
     type: hysteria
@@ -58,6 +58,20 @@ proxies:
     down: "20 Mbps"
     sni: bing.com
   -
+    name: "vless 以色列+V2CROSS.COM (5)"
+    server: 5d0319t.nl7.h1clayd.click
+    port: 443
+    udp: true
+    skip-cert-verify: false
+    tls: true
+    servername: 5d0319t.nl7.h1clayd.click
+    reality-opts:
+      public-key: l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs
+      short-id: 361d0dd59c70516f
+    client-fingerprint: chrome
+    type: vless
+    uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+  -
     name: "hysteria 🇺🇸_US_美国_IPV4 (2)"
     type: hysteria
     server: "137.175.82.41"
@@ -75,10 +89,11 @@ proxy-groups:
     type: select
     proxies:
       - AUTO
-      - "vmess 🇮🇹 意大利 ITA 8"
       - "hysteria 🇫🇷_FR_法国_IPV4"
+      - "vmess 🇮🇹 意大利 ITA 8"
       - "hysteria 🇺🇸_US_美国_IPV4 (3)"
       - "hysteria 🇺🇸_US_美国_IPV4"
+      - "vless 以色列+V2CROSS.COM (5)"
       - "hysteria 🇺🇸_US_美国_IPV4 (2)"
   -
     name: AUTO
@@ -88,10 +103,11 @@ proxy-groups:
     tolerance: 150
     lazy: false
     proxies:
-      - "vmess 🇮🇹 意大利 ITA 8"
       - "hysteria 🇫🇷_FR_法国_IPV4"
+      - "vmess 🇮🇹 意大利 ITA 8"
       - "hysteria 🇺🇸_US_美国_IPV4 (3)"
       - "hysteria 🇺🇸_US_美国_IPV4"
+      - "vless 以色列+V2CROSS.COM (5)"
       - "hysteria 🇺🇸_US_美国_IPV4 (2)"
 rules:
   - "IP-CIDR,127.0.0.0/8,DIRECT,no-resolve"
