@@ -10,17 +10,15 @@ profile:
   store-selected: true
 proxies:
   -
-    name: "hysteria 🇺🇸_US_美国_IPV4 (4)"
-    type: hysteria
-    server: "38.6.222.131"
-    port: 11008
-    auth-str: dongtaiwang.com
-    alpn:
-      - h3
+    name: "trojan 香港1 @ripaojiedian"
+    server: f01.fzvip1.com
+    port: 27120
+    udp: true
     skip-cert-verify: true
-    up: "11 Mbps"
-    down: "55 Mbps"
-    sni: bing.com
+    tls: true
+    servername: www.biliimg.com
+    type: trojan
+    password: 5a7a23b9-0699-4bd6-b558-cc57fe3f8ed4
   -
     name: "hysteria 🇺🇸_US_美国_IPV4 (3)"
     type: hysteria
@@ -33,6 +31,18 @@ proxies:
     up: "11 Mbps"
     down: "55 Mbps"
     sni: bing.com
+  -
+    name: "vmess 🇮🇹 意大利 ITA 8"
+    type: vmess
+    server: "202.50.253.141"
+    port: 11371
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    udp: true
+    tls: true
+    servername: xmfhlpy.com
+    skip-cert-verify: false
   -
     name: "hysteria 🇫🇷_FR_法国_IPV4"
     type: hysteria
@@ -58,44 +68,27 @@ proxies:
     down: "20 Mbps"
     sni: bing.com
   -
-    name: "hysteria 🇺🇸_US_美国_IPV4 (2)"
-    type: hysteria
-    server: "137.175.82.41"
-    port: 20022
-    auth-str: dongtaiwang.com
-    alpn:
-      - h3
-    skip-cert-verify: true
-    up: "11 Mbps"
-    down: "55 Mbps"
-    sni: bing.com
-  -
-    name: "vless 🇩🇪 德国 DEU (33)"
-    server: "196.196.148.187"
-    port: 443
+    name: "trojan 韩国 @ripaojiedian"
+    server: f01.fzvip1.com
+    port: 27190
     udp: true
-    skip-cert-verify: false
+    skip-cert-verify: true
     tls: true
-    servername: 33999at.de22.hopnode.icu
-    reality-opts:
-      public-key: HTvcrX7gBbvxwZ_0Ok-P8fB_3tYJI_AxdnLi6qzpW2Q
-      short-id: 217d9020b82aa769
-    client-fingerprint: chrome
-    type: vless
-    uuid: 55bd4521-3f45-4749-9855-6f37d0140984
-    flow: xtls-rprx-vision
+    servername: www.biliimg.com
+    type: trojan
+    password: 5a7a23b9-0699-4bd6-b558-cc57fe3f8ed4
 proxy-groups:
   -
     name: PROXY
     type: select
     proxies:
       - AUTO
-      - "hysteria 🇺🇸_US_美国_IPV4 (4)"
+      - "trojan 香港1 @ripaojiedian"
       - "hysteria 🇺🇸_US_美国_IPV4 (3)"
+      - "vmess 🇮🇹 意大利 ITA 8"
       - "hysteria 🇫🇷_FR_法国_IPV4"
       - "hysteria 🇺🇸_US_美国_IPV4"
-      - "hysteria 🇺🇸_US_美国_IPV4 (2)"
-      - "vless 🇩🇪 德国 DEU (33)"
+      - "trojan 韩国 @ripaojiedian"
   -
     name: AUTO
     type: url-test
@@ -104,12 +97,12 @@ proxy-groups:
     tolerance: 150
     lazy: false
     proxies:
-      - "hysteria 🇺🇸_US_美国_IPV4 (4)"
+      - "trojan 香港1 @ripaojiedian"
       - "hysteria 🇺🇸_US_美国_IPV4 (3)"
+      - "vmess 🇮🇹 意大利 ITA 8"
       - "hysteria 🇫🇷_FR_法国_IPV4"
       - "hysteria 🇺🇸_US_美国_IPV4"
-      - "hysteria 🇺🇸_US_美国_IPV4 (2)"
-      - "vless 🇩🇪 德国 DEU (33)"
+      - "trojan 韩国 @ripaojiedian"
 rules:
   - "IP-CIDR,127.0.0.0/8,DIRECT,no-resolve"
   - "IP-CIDR,10.0.0.0/8,DIRECT,no-resolve"
