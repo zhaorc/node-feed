@@ -48,6 +48,21 @@ proxies:
     up: "11 Mbps"
     down: "55 Mbps"
     sni: bing.com
+  -
+    name: "vless 🇨🇦 加拿大 CAN (7)"
+    server: "178.93.212.106"
+    port: 52014
+    udp: true
+    skip-cert-verify: false
+    tls: true
+    servername: cloudflare.com
+    reality-opts:
+      public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+      short-id: d4b7e8c1a9f2b3e5
+    client-fingerprint: random
+    type: vless
+    uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+    flow: xtls-rprx-vision
 proxy-groups:
   -
     name: PROXY
@@ -57,6 +72,7 @@ proxy-groups:
       - "vmess 🇮🇹 意大利 ITA 8"
       - "vless 🇨🇦 加拿大 CAN (8)"
       - "hysteria 🇫🇷_FR_法国_IPV4"
+      - "vless 🇨🇦 加拿大 CAN (7)"
   -
     name: AUTO
     type: url-test
@@ -68,6 +84,7 @@ proxy-groups:
       - "vmess 🇮🇹 意大利 ITA 8"
       - "vless 🇨🇦 加拿大 CAN (8)"
       - "hysteria 🇫🇷_FR_法国_IPV4"
+      - "vless 🇨🇦 加拿大 CAN (7)"
 rules:
   - "IP-CIDR,127.0.0.0/8,DIRECT,no-resolve"
   - "IP-CIDR,10.0.0.0/8,DIRECT,no-resolve"
