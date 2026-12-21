@@ -22,6 +22,18 @@ proxies:
     down: "55 Mbps"
     sni: bing.com
   -
+    name: "hysteria 🇺🇸_US_美国_IPV4 (3)"
+    type: hysteria
+    server: "38.6.222.132"
+    port: 11008
+    auth-str: dongtaiwang.com
+    alpn:
+      - h3
+    skip-cert-verify: true
+    up: "11 Mbps"
+    down: "55 Mbps"
+    sni: bing.com
+  -
     name: "vmess 🇮🇹 意大利 ITA 8"
     type: vmess
     server: "202.50.253.141"
@@ -46,6 +58,18 @@ proxies:
     down: "20 Mbps"
     sni: bing.com
   -
+    name: "hysteria 🇺🇸_US_美国_IPV4 (2)"
+    type: hysteria
+    server: "137.175.82.41"
+    port: 20022
+    auth-str: dongtaiwang.com
+    alpn:
+      - h3
+    skip-cert-verify: true
+    up: "11 Mbps"
+    down: "55 Mbps"
+    sni: bing.com
+  -
     name: "vless 🇳🇱 荷兰 NLD (27)"
     server: 5d0319t.nl7.h1clayd.click
     port: 443
@@ -59,30 +83,6 @@ proxies:
     client-fingerprint: chrome
     type: vless
     uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
-  -
-    name: "hysteria 🇺🇸_US_美国_IPV4 (2)"
-    type: hysteria
-    server: "137.175.82.41"
-    port: 20022
-    auth-str: dongtaiwang.com
-    alpn:
-      - h3
-    skip-cert-verify: true
-    up: "11 Mbps"
-    down: "55 Mbps"
-    sni: bing.com
-  -
-    name: "hysteria 🇺🇸_US_美国_IPV4 (3)"
-    type: hysteria
-    server: "38.6.222.132"
-    port: 11008
-    auth-str: dongtaiwang.com
-    alpn:
-      - h3
-    skip-cert-verify: true
-    up: "11 Mbps"
-    down: "55 Mbps"
-    sni: bing.com
 proxy-groups:
   -
     name: PROXY
@@ -90,11 +90,11 @@ proxy-groups:
     proxies:
       - AUTO
       - "hysteria 🇫🇷_FR_法国_IPV4"
+      - "hysteria 🇺🇸_US_美国_IPV4 (3)"
       - "vmess 🇮🇹 意大利 ITA 8"
       - "hysteria 🇺🇸_US_美国_IPV4"
-      - "vless 🇳🇱 荷兰 NLD (27)"
       - "hysteria 🇺🇸_US_美国_IPV4 (2)"
-      - "hysteria 🇺🇸_US_美国_IPV4 (3)"
+      - "vless 🇳🇱 荷兰 NLD (27)"
   -
     name: AUTO
     type: url-test
@@ -104,11 +104,11 @@ proxy-groups:
     lazy: false
     proxies:
       - "hysteria 🇫🇷_FR_法国_IPV4"
+      - "hysteria 🇺🇸_US_美国_IPV4 (3)"
       - "vmess 🇮🇹 意大利 ITA 8"
       - "hysteria 🇺🇸_US_美国_IPV4"
-      - "vless 🇳🇱 荷兰 NLD (27)"
       - "hysteria 🇺🇸_US_美国_IPV4 (2)"
-      - "hysteria 🇺🇸_US_美国_IPV4 (3)"
+      - "vless 🇳🇱 荷兰 NLD (27)"
 rules:
   - "IP-CIDR,127.0.0.0/8,DIRECT,no-resolve"
   - "IP-CIDR,10.0.0.0/8,DIRECT,no-resolve"
