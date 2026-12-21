@@ -22,6 +22,16 @@ proxies:
     down: "55 Mbps"
     sni: bing.com
   -
+    name: "trojan 香港1 @ripaojiedian"
+    server: f01.fzvip1.com
+    port: 27120
+    udp: true
+    skip-cert-verify: true
+    tls: true
+    servername: www.biliimg.com
+    type: trojan
+    password: 5a7a23b9-0699-4bd6-b558-cc57fe3f8ed4
+  -
     name: "vmess 🇮🇹 意大利 ITA 8"
     type: vmess
     server: "202.50.253.141"
@@ -33,16 +43,6 @@ proxies:
     tls: true
     servername: xmfhlpy.com
     skip-cert-verify: false
-  -
-    name: "trojan 香港1 @ripaojiedian"
-    server: f01.fzvip1.com
-    port: 27120
-    udp: true
-    skip-cert-verify: true
-    tls: true
-    servername: www.biliimg.com
-    type: trojan
-    password: 5a7a23b9-0699-4bd6-b558-cc57fe3f8ed4
   -
     name: "hysteria 🇺🇸_US_美国_IPV4"
     type: hysteria
@@ -68,15 +68,20 @@ proxies:
     down: "55 Mbps"
     sni: bing.com
   -
-    name: "trojan 韩国 @ripaojiedian"
-    server: f01.fzvip1.com
-    port: 27190
+    name: "vless 🇨🇦 加拿大 CAN (7)"
+    server: "178.93.212.106"
+    port: 52014
     udp: true
-    skip-cert-verify: true
+    skip-cert-verify: false
     tls: true
-    servername: www.biliimg.com
-    type: trojan
-    password: 5a7a23b9-0699-4bd6-b558-cc57fe3f8ed4
+    servername: cloudflare.com
+    reality-opts:
+      public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+      short-id: d4b7e8c1a9f2b3e5
+    client-fingerprint: random
+    type: vless
+    uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+    flow: xtls-rprx-vision
 proxy-groups:
   -
     name: PROXY
@@ -84,11 +89,11 @@ proxy-groups:
     proxies:
       - AUTO
       - "hysteria 🇫🇷_FR_法国_IPV4"
-      - "vmess 🇮🇹 意大利 ITA 8"
       - "trojan 香港1 @ripaojiedian"
+      - "vmess 🇮🇹 意大利 ITA 8"
       - "hysteria 🇺🇸_US_美国_IPV4"
       - "hysteria 🇺🇸_US_美国_IPV4 (2)"
-      - "trojan 韩国 @ripaojiedian"
+      - "vless 🇨🇦 加拿大 CAN (7)"
   -
     name: AUTO
     type: url-test
@@ -98,11 +103,11 @@ proxy-groups:
     lazy: false
     proxies:
       - "hysteria 🇫🇷_FR_法国_IPV4"
-      - "vmess 🇮🇹 意大利 ITA 8"
       - "trojan 香港1 @ripaojiedian"
+      - "vmess 🇮🇹 意大利 ITA 8"
       - "hysteria 🇺🇸_US_美国_IPV4"
       - "hysteria 🇺🇸_US_美国_IPV4 (2)"
-      - "trojan 韩国 @ripaojiedian"
+      - "vless 🇨🇦 加拿大 CAN (7)"
 rules:
   - "IP-CIDR,127.0.0.0/8,DIRECT,no-resolve"
   - "IP-CIDR,10.0.0.0/8,DIRECT,no-resolve"
