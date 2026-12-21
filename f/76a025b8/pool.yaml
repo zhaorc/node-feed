@@ -58,20 +58,6 @@ proxies:
     down: "20 Mbps"
     sni: bing.com
   -
-    name: "vless 🇳🇱 荷兰 NLD (27)"
-    server: 5d0319t.nl7.h1clayd.click
-    port: 443
-    udp: true
-    skip-cert-verify: false
-    tls: true
-    servername: 5d0319t.nl7.h1clayd.click
-    reality-opts:
-      public-key: l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs
-      short-id: 361d0dd59c70516f
-    client-fingerprint: chrome
-    type: vless
-    uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
-  -
     name: "hysteria 🇺🇸_US_美国_IPV4 (2)"
     type: hysteria
     server: "137.175.82.41"
@@ -93,7 +79,6 @@ proxy-groups:
       - "hysteria 🇫🇷_FR_法国_IPV4"
       - "hysteria 🇺🇸_US_美国_IPV4 (3)"
       - "hysteria 🇺🇸_US_美国_IPV4"
-      - "vless 🇳🇱 荷兰 NLD (27)"
       - "hysteria 🇺🇸_US_美国_IPV4 (2)"
   -
     name: AUTO
@@ -107,7 +92,6 @@ proxy-groups:
       - "hysteria 🇫🇷_FR_法国_IPV4"
       - "hysteria 🇺🇸_US_美国_IPV4 (3)"
       - "hysteria 🇺🇸_US_美国_IPV4"
-      - "vless 🇳🇱 荷兰 NLD (27)"
       - "hysteria 🇺🇸_US_美国_IPV4 (2)"
 rules:
   - "IP-CIDR,127.0.0.0/8,DIRECT,no-resolve"
