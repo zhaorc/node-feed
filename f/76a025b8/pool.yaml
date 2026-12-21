@@ -10,36 +10,9 @@ profile:
   store-selected: true
 proxies:
   -
-    name: "vless 🇸🇪 瑞典 SWE (17)"
-    server: "144.31.179.135"
-    port: 2053
-    udp: true
-    skip-cert-verify: false
-    tls: true
-    servername: www.samsung.com
-    reality-opts:
-      public-key: f3Ooz7Yxw4QqQNxddxYG0zOewK8zullgKVTBZxR1a0Y
-      short-id: cc981b746a300649
-    client-fingerprint: chrome
-    type: vless
-    uuid: 3be8be9d-5afc-481b-966f-ab683914ce59
-    flow: xtls-rprx-vision
-  -
     name: "vmess 🇬🇧 英国 GBR 2 (3)"
     type: vmess
     server: "176.126.194.8"
-    port: 1270
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    alterId: 0
-    cipher: auto
-    udp: true
-    tls: true
-    servername: xmfhlpy.com
-    skip-cert-verify: false
-  -
-    name: "vmess 🇺🇸 美国 USA 7 (9)"
-    type: vmess
-    server: "172.252.128.8"
     port: 1270
     uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
     alterId: 0
@@ -61,13 +34,17 @@ proxies:
     down: "55 Mbps"
     sni: bing.com
   -
-    name: "ss 🇮🇹 意大利 ITA (18)"
-    type: ss
-    server: "202.50.253.137"
-    port: 19999
-    cipher: aes-256-gcm
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    name: "vmess 🇺🇸 美国 USA 7 (9)"
+    type: vmess
+    server: "172.252.128.8"
+    port: 1270
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
     udp: true
+    tls: true
+    servername: xmfhlpy.com
+    skip-cert-verify: false
   -
     name: "ss 🇨🇦 加拿大 CAN #2 (2)"
     type: ss
@@ -112,29 +89,28 @@ proxies:
     uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
     flow: xtls-rprx-vision
   -
-    name: "vmess 🇩🇪 德国 DEU (44)"
-    type: vmess
-    server: "107.149.35.17"
-    port: 1270
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    alterId: 0
-    cipher: auto
+    name: "ss 🇮🇹 意大利 ITA (18)"
+    type: ss
+    server: "202.50.253.137"
+    port: 19999
+    cipher: aes-256-gcm
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
-    tls: true
-    servername: xmfhlpy.com
-    skip-cert-verify: false
   -
-    name: "vmess 🇮🇹 意大利 ITA 2 (4)"
-    type: vmess
-    server: "202.50.253.141"
-    port: 11371
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    alterId: 0
-    cipher: auto
+    name: "vless 🇸🇪 瑞典 SWE (17)"
+    server: "144.31.179.135"
+    port: 2053
     udp: true
-    tls: true
-    servername: xmfhlpy.com
     skip-cert-verify: false
+    tls: true
+    servername: www.samsung.com
+    reality-opts:
+      public-key: f3Ooz7Yxw4QqQNxddxYG0zOewK8zullgKVTBZxR1a0Y
+      short-id: cc981b746a300649
+    client-fingerprint: chrome
+    type: vless
+    uuid: 3be8be9d-5afc-481b-966f-ab683914ce59
+    flow: xtls-rprx-vision
   -
     name: "vmess 🇮🇹 意大利 ITA 6 (2)"
     type: vmess
@@ -156,13 +132,17 @@ proxies:
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
   -
-    name: "ss 🇬🇧 英国 GBR #5 (2)"
-    type: ss
-    server: "185.122.130.27"
-    port: 19999
-    cipher: aes-256-gcm
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    name: "vmess 🇮🇹 意大利 ITA 2 (4)"
+    type: vmess
+    server: "202.50.253.141"
+    port: 11371
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
     udp: true
+    tls: true
+    servername: xmfhlpy.com
+    skip-cert-verify: false
   -
     name: "vless 以色列+V2CROSS.COM (10)"
     server: 5d0319t.nl7.h1clayd.click
@@ -185,28 +165,52 @@ proxies:
     cipher: aes-256-gcm
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
+  -
+    name: "vmess 🇩🇪 德国 DEU (44)"
+    type: vmess
+    server: "107.149.35.17"
+    port: 1270
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    udp: true
+    tls: true
+    servername: xmfhlpy.com
+    skip-cert-verify: false
+  -
+    name: "hysteria 🇺🇸_US_美国_IPV4 (2)"
+    type: hysteria
+    server: "137.175.82.41"
+    port: 20022
+    auth-str: dongtaiwang.com
+    alpn:
+      - h3
+    skip-cert-verify: true
+    up: "11 Mbps"
+    down: "55 Mbps"
+    sni: bing.com
 proxy-groups:
   -
     name: PROXY
     type: select
     proxies:
       - AUTO
-      - "vless 🇸🇪 瑞典 SWE (17)"
       - "vmess 🇬🇧 英国 GBR 2 (3)"
-      - "vmess 🇺🇸 美国 USA 7 (9)"
       - "hysteria 🇫🇷_FR_法国_IPV4"
-      - "ss 🇮🇹 意大利 ITA (18)"
+      - "vmess 🇺🇸 美国 USA 7 (9)"
       - "ss 🇨🇦 加拿大 CAN #2 (2)"
       - "ss 🇨🇦 加拿大 CAN #1 (3)"
       - "vmess 🇮🇹 意大利 ITA 8"
       - "vless 🇨🇦 加拿大 CAN (8)"
-      - "vmess 🇩🇪 德国 DEU (44)"
-      - "vmess 🇮🇹 意大利 ITA 2 (4)"
+      - "ss 🇮🇹 意大利 ITA (18)"
+      - "vless 🇸🇪 瑞典 SWE (17)"
       - "vmess 🇮🇹 意大利 ITA 6 (2)"
       - "ss 🇬🇧 英国 GBR (8)"
-      - "ss 🇬🇧 英国 GBR #5 (2)"
+      - "vmess 🇮🇹 意大利 ITA 2 (4)"
       - "vless 以色列+V2CROSS.COM (10)"
       - "ss 🇲🇽 墨西哥 MEX #1"
+      - "vmess 🇩🇪 德国 DEU (44)"
+      - "hysteria 🇺🇸_US_美国_IPV4 (2)"
   -
     name: AUTO
     type: url-test
@@ -215,22 +219,22 @@ proxy-groups:
     tolerance: 150
     lazy: false
     proxies:
-      - "vless 🇸🇪 瑞典 SWE (17)"
       - "vmess 🇬🇧 英国 GBR 2 (3)"
-      - "vmess 🇺🇸 美国 USA 7 (9)"
       - "hysteria 🇫🇷_FR_法国_IPV4"
-      - "ss 🇮🇹 意大利 ITA (18)"
+      - "vmess 🇺🇸 美国 USA 7 (9)"
       - "ss 🇨🇦 加拿大 CAN #2 (2)"
       - "ss 🇨🇦 加拿大 CAN #1 (3)"
       - "vmess 🇮🇹 意大利 ITA 8"
       - "vless 🇨🇦 加拿大 CAN (8)"
-      - "vmess 🇩🇪 德国 DEU (44)"
-      - "vmess 🇮🇹 意大利 ITA 2 (4)"
+      - "ss 🇮🇹 意大利 ITA (18)"
+      - "vless 🇸🇪 瑞典 SWE (17)"
       - "vmess 🇮🇹 意大利 ITA 6 (2)"
       - "ss 🇬🇧 英国 GBR (8)"
-      - "ss 🇬🇧 英国 GBR #5 (2)"
+      - "vmess 🇮🇹 意大利 ITA 2 (4)"
       - "vless 以色列+V2CROSS.COM (10)"
       - "ss 🇲🇽 墨西哥 MEX #1"
+      - "vmess 🇩🇪 德国 DEU (44)"
+      - "hysteria 🇺🇸_US_美国_IPV4 (2)"
 rules:
   - "IP-CIDR,127.0.0.0/8,DIRECT,no-resolve"
   - "IP-CIDR,10.0.0.0/8,DIRECT,no-resolve"
