@@ -34,16 +34,6 @@ proxies:
     down: "55 Mbps"
     sni: bing.com
   -
-    name: "trojan 香港1 @ripaojiedian"
-    server: f01.fzvip1.com
-    port: 27120
-    udp: true
-    skip-cert-verify: true
-    tls: true
-    servername: www.biliimg.com
-    type: trojan
-    password: 5a7a23b9-0699-4bd6-b558-cc57fe3f8ed4
-  -
     name: "vmess 🇮🇹 意大利 ITA 8"
     type: vmess
     server: "202.50.253.141"
@@ -99,7 +89,6 @@ proxy-groups:
       - AUTO
       - "hysteria 🇫🇷_FR_法国_IPV4"
       - "hysteria 🇺🇸_US_美国_IPV4 (4)"
-      - "trojan 香港1 @ripaojiedian"
       - "vmess 🇮🇹 意大利 ITA 8"
       - "hysteria 🇺🇸_US_美国_IPV4 (3)"
       - "hysteria 🇺🇸_US_美国_IPV4 (2)"
@@ -114,7 +103,6 @@ proxy-groups:
     proxies:
       - "hysteria 🇫🇷_FR_法国_IPV4"
       - "hysteria 🇺🇸_US_美国_IPV4 (4)"
-      - "trojan 香港1 @ripaojiedian"
       - "vmess 🇮🇹 意大利 ITA 8"
       - "hysteria 🇺🇸_US_美国_IPV4 (3)"
       - "hysteria 🇺🇸_US_美国_IPV4 (2)"
