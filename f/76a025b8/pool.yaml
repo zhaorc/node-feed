@@ -10,29 +10,29 @@ profile:
   store-selected: true
 proxies:
   -
-    name: "vmess 🇮🇹 意大利 ITA 2 (4)"
-    type: vmess
-    server: "202.50.253.141"
-    port: 11371
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    alterId: 0
-    cipher: auto
+    name: "ss 🏳[www.v2nodes.com] ss- #2"
+    type: ss
+    server: "93.177.115.9"
+    port: 19999
+    cipher: aes-256-gcm
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
-    tls: true
-    servername: xmfhlpy.com
-    skip-cert-verify: false
   -
-    name: "vmess 🇺🇸 美国 USA 9 (5)"
-    type: vmess
-    server: "76.9.109.8"
-    port: 1270
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    alterId: 0
-    cipher: auto
+    name: "ss 🇮🇹 意大利 ITA (18)"
+    type: ss
+    server: "202.50.253.137"
+    port: 19999
+    cipher: aes-256-gcm
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
-    tls: true
-    servername: xmfhlpy.com
-    skip-cert-verify: false
+  -
+    name: "ss 🇮🇹 意大利 ITA (6)"
+    type: ss
+    server: "202.50.253.45"
+    port: 19999
+    cipher: aes-256-gcm
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
   -
     name: "vmess 🇮🇹 意大利 ITA 6 (2)"
     type: vmess
@@ -46,13 +46,28 @@ proxies:
     servername: xmfhlpy.com
     skip-cert-verify: false
   -
-    name: "ss 🇮🇹 意大利 ITA (18)"
+    name: "ss 新西兰+V2CROSS.COM (2)"
     type: ss
-    server: "202.50.253.137"
+    server: "202.50.253.45"
     port: 19999
     cipher: aes-256-gcm
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
+  -
+    name: "vless 英国+V2CROSS.COM (5)"
+    server: "82.153.233.25"
+    port: 52014
+    udp: true
+    skip-cert-verify: false
+    tls: true
+    servername: cloudflare.com
+    reality-opts:
+      public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+      short-id: d4b7e8c1a9f2b3e5
+    client-fingerprint: chrome
+    type: vless
+    uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+    flow: xtls-rprx-vision
   -
     name: "ss 🇬🇧 英国 GBR (8)"
     type: ss
@@ -61,6 +76,18 @@ proxies:
     cipher: aes-256-gcm
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
+  -
+    name: "vmess 🇺🇸 美国 USA 9 (5)"
+    type: vmess
+    server: "76.9.109.8"
+    port: 1270
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    udp: true
+    tls: true
+    servername: xmfhlpy.com
+    skip-cert-verify: false
   -
     name: "hysteria 🇫🇷_FR_法国_IPV4"
     type: hysteria
@@ -153,49 +180,20 @@ proxies:
     tls: true
     servername: xmfhlpy.com
     skip-cert-verify: false
-  -
-    name: "ss 🇲🇽 墨西哥 MEX (2)"
-    type: ss
-    server: "151.242.20.9"
-    port: 19999
-    cipher: aes-256-gcm
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  -
-    name: "vmess 🇺🇸 美国 USA (122)"
-    type: vmess
-    server: "173.232.182.114"
-    port: 11371
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    alterId: 0
-    cipher: auto
-    udp: true
-    tls: true
-    servername: xmfhlpy.com
-    skip-cert-verify: false
-  -
-    name: "vmess 🇸🇪 瑞典 SWE (8)"
-    type: vmess
-    server: "151.247.88.89"
-    port: 1270
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    alterId: 0
-    cipher: auto
-    udp: true
-    tls: true
-    servername: xmfhlpy.com
-    skip-cert-verify: false
 proxy-groups:
   -
     name: PROXY
     type: select
     proxies:
       - AUTO
-      - "vmess 🇮🇹 意大利 ITA 2 (4)"
-      - "vmess 🇺🇸 美国 USA 9 (5)"
-      - "vmess 🇮🇹 意大利 ITA 6 (2)"
+      - "ss 🏳[www.v2nodes.com] ss- #2"
       - "ss 🇮🇹 意大利 ITA (18)"
+      - "ss 🇮🇹 意大利 ITA (6)"
+      - "vmess 🇮🇹 意大利 ITA 6 (2)"
+      - "ss 新西兰+V2CROSS.COM (2)"
+      - "vless 英国+V2CROSS.COM (5)"
       - "ss 🇬🇧 英国 GBR (8)"
+      - "vmess 🇺🇸 美国 USA 9 (5)"
       - "hysteria 🇫🇷_FR_法国_IPV4"
       - "ss 🇬🇧 英国 GBR #5 (2)"
       - "vmess 🇮🇹 意大利 ITA 8"
@@ -204,9 +202,6 @@ proxy-groups:
       - "hysteria 🇺🇸_US_美国_IPV4 (4)"
       - "vmess 🇬🇧 英国 GBR 2 (3)"
       - "vmess 🇧🇪 比利时 BEL (25)"
-      - "ss 🇲🇽 墨西哥 MEX (2)"
-      - "vmess 🇺🇸 美国 USA (122)"
-      - "vmess 🇸🇪 瑞典 SWE (8)"
   -
     name: AUTO
     type: url-test
@@ -215,11 +210,14 @@ proxy-groups:
     tolerance: 150
     lazy: false
     proxies:
-      - "vmess 🇮🇹 意大利 ITA 2 (4)"
-      - "vmess 🇺🇸 美国 USA 9 (5)"
-      - "vmess 🇮🇹 意大利 ITA 6 (2)"
+      - "ss 🏳[www.v2nodes.com] ss- #2"
       - "ss 🇮🇹 意大利 ITA (18)"
+      - "ss 🇮🇹 意大利 ITA (6)"
+      - "vmess 🇮🇹 意大利 ITA 6 (2)"
+      - "ss 新西兰+V2CROSS.COM (2)"
+      - "vless 英国+V2CROSS.COM (5)"
       - "ss 🇬🇧 英国 GBR (8)"
+      - "vmess 🇺🇸 美国 USA 9 (5)"
       - "hysteria 🇫🇷_FR_法国_IPV4"
       - "ss 🇬🇧 英国 GBR #5 (2)"
       - "vmess 🇮🇹 意大利 ITA 8"
@@ -228,9 +226,6 @@ proxy-groups:
       - "hysteria 🇺🇸_US_美国_IPV4 (4)"
       - "vmess 🇬🇧 英国 GBR 2 (3)"
       - "vmess 🇧🇪 比利时 BEL (25)"
-      - "ss 🇲🇽 墨西哥 MEX (2)"
-      - "vmess 🇺🇸 美国 USA (122)"
-      - "vmess 🇸🇪 瑞典 SWE (8)"
 rules:
   - "IP-CIDR,127.0.0.0/8,DIRECT,no-resolve"
   - "IP-CIDR,10.0.0.0/8,DIRECT,no-resolve"
